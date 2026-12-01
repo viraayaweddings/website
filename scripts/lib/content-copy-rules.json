@@ -281,8 +281,8 @@
  },
  {
   "path": "/about-us",
-  "before": "<p>Backed by over a decade of industry experience, Viraaya Weddings brings together the speed of smart technology and the honesty of people who genuinely know this industry, so every decision you make feels well-informed and completely confident.<br />\n<br />\nBecause when the first step feels right, everything that follows becomes easier and far more joyful.</p>",
-  "after": "<p><strong>Backed by over a decade</strong><br />\nAt Viraaya Weddings, we help you plan your dream wedding while keeping everything within budget, preferences, and expectations. From the first conversation to the final celebration, we make every detail count.<br />\n<br />\nYour dream wedding starts with Viraaya Weddings. Explore every possibility and plan every detail without any worries.</p>"
+  "before": "<p><strong>Backed by over a decade</strong><br />\nAt Viraaya Weddings, we help you plan your dream wedding while keeping everything within budget, preferences, and expectations. From the first conversation to the final celebration, we make every detail count.<br />\n<br />\nYour dream wedding starts with Viraaya Weddings. Explore every possibility and plan every detail without any worries.</p>",
+  "after": "<p><strong>Backed by over a decade of industry experience</strong><br />\nAt Viraaya Weddings, we help you plan your dream wedding while keeping everything within budget, preferences, and expectations. From the first conversation to the final celebration, we make every detail count.<br />\n<br />\nYour dream wedding starts with Viraaya Weddings. Explore every possibility and plan every detail without any worries.</p>"
  },
  {
   "path": "/about-us",
@@ -296,8 +296,8 @@
  },
  {
   "path": "/check-hotel-availability",
-  "before": "Check Hotel <span class=\"fw-600 text-primary\">Availability</span>\n",
-  "after": "Lock In Your Dream Venue <span class=\"fw-600 text-primary\">Without the Chase</span>\n"
+  "before": "<h1 class=\"all-heading font-family01 fs-40 fw-100 text-maroon-900 mb-md-5\">\n                    Lock In Your Dream Venue <span class=\"fw-600 text-primary\">Without the Chase</span>\n                </h1>",
+  "after": "<h1 class=\"all-heading font-family01 fs-40 fw-100 text-maroon-900 mb-2\">\n                    Check Hotel <span class=\"fw-600 text-primary\">Availability</span>\n                </h1>\n                <p class=\"font-family01 fs-22 fw-300 text-maroon-900 mb-md-5\">Lock In Your Dream Venue Without the Chase</p>"
  },
  {
   "path": "/check-hotel-availability",
@@ -361,8 +361,8 @@
  },
  {
   "path": "/check-hotel-availability",
-  "before": "</span> Option to submit up to <strong>3 preferred dates</strong></li>",
-  "after": "</span> Shortlist at least <strong>3 dates</strong> before submission</li>"
+  "before": "</span> Shortlist at least <strong>3 dates</strong> before submission</li>",
+  "after": "</span> Shortlist up to <strong>3 dates</strong> before submission</li>"
  },
  {
   "path": "/check-hotel-availability",
@@ -461,8 +461,8 @@
  },
  {
   "path": "/wedding-consultation",
-  "before": "fs-40 fw-200 text-white\">Book a Private <br><span class=\"fw-600\">Consultation</span></h1>",
-  "after": "fs-40 fw-200 text-white\">Plan Your Luxury <br><span class=\"fw-600\">Dream Wedding</span></h1>"
+  "before": "fs-40 fw-200 text-white\">Plan Your Luxury <br><span class=\"fw-600\">Dream Wedding</span></h1>",
+  "after": "fs-40 fw-200 text-white mb-2\">Book a Private <br><span class=\"fw-600\">Consultation</span></h1>\n<p class=\"text-white font-family01 fs-22 fw-300 mb-2\">Plan Your Luxury Dream Wedding</p>"
  },
  {
   "path": "/wedding-consultation",
@@ -763,5 +763,35 @@
   "path": "/terms-of-use",
   "before": "<p>These Terms of Use govern your access to and use of our website. By accessing this website, you accept these terms in full.</p><p><strong>Use of Website</strong></p><p>The content provided on this website is for informational and inspirational purposes only. We reserve the right to modify, suspend, or discontinue any part of the website without prior notice.</p><p><strong>Intellectual Property Rights</strong></p><p>All content, including images, graphics, text, logos, videos, and design elements, is the intellectual property of our brand and protected by copyright laws.</p><p>You may not reproduce, distribute, or use any material without prior written consent.</p><p><strong>User Conduct</strong></p><ul><li>You agree not to misuse the website or attempt to disrupt its functionality</li><li>You must not submit false or misleading information</li><li>You may not use the website for any unlawful activity</li></ul><p><strong>Third-Party Links</strong></p><p>Our website may contain links to external websites. We are not responsible for the content or privacy practices of those websites.</p><p><strong>Limitation of Liability</strong></p><p>We shall not be liable for any loss or damage arising from your use of the website, including but not limited to indirect or consequential loss.</p><p><strong>Termination</strong></p><p>We reserve the right to restrict or terminate access to our website if any terms are violated.</p><p><strong>Changes to Terms</strong></p><p>These terms may be revised at any time. Continued use of the website signifies acceptance of the updated terms.</p>",
   "after": "<p><em>Effective date: 1 December 2026</em></p><p>These Terms of Use set out the rules for using the Viraaya Weddings website and services. Please read them carefully before booking your consultation or sharing any details.</p><h5>1. Acceptance of Terms</h5><p>Welcome to Viraaya Weddings! By accessing or using our website, booking a consultation, or using any of our services, you agree to these Terms of Use and our <a href=\"/privacy-policy\">Privacy Policy</a>. If you don’t agree with these terms, please do not use our website or services.</p><h5>2. About Our Services</h5><p>Viraaya Weddings is a luxury wedding planner that provides wedding planning and advisory services to clients, including consultation, destination and guest count guidance, venue guidance, budget planning, and access to hotel and venue partners.</p><h5>3. Eligibility</h5><p>You must be at least 18 years old to enter into a contract for our services. By using our website, you confirm that you meet this requirement.</p><h5>4. Consultation Bookings</h5><ul><li><strong>Bookings:</strong> A consultation is confirmed only after you complete the booking process and, where applicable, the payment.</li><li><strong>Accurate information:</strong> You agree to provide correct and precise information, such as preferred destination, guest count, and budget.</li><li><strong>Rescheduling:</strong> If you wish to reschedule, please inform us at least 48 hours before your session and we will reschedule your booking without any issues.</li><li><strong>No-shows:</strong> If you miss your session without notice, we may consider it completed.</li></ul><h5>5. Fees and Payments</h5><ul><li>The consultation fee, if any, is shown at the time of booking, inclusive or exclusive of applicable taxes as stated.</li><li>Payments are processed securely through our payment partner, and we do not store your card details.</li><li>Fees are non-refundable except as set out in our <a href=\"/cancellation-policy\">Cancellation Policy</a> and <a href=\"/refund-policy\">Refund Policy</a>.</li></ul><h5>6. Budget, Pricing, and Availability</h5><p>Budget estimates shared in the consultation are based on the information you provide and the rates available at that time. Prices, availability, and terms set by hotels, venues, and vendors may change until the booking is confirmed.</p><h5>7. Third-Party Venues and Vendors</h5><p>We connect you with hotels, venues, and vendors, but we don’t own or control them. We always aim to work with trusted partners, but we are not responsible for the services, conduct, or performance of third parties. Their own terms and conditions apply to your dealings with them.</p><h5>8. Your Responsibilities</h5><p>You agree:</p><ul><li>To use the website only for lawful purposes</li><li>Not to misuse, copy, or interfere with the website</li><li>Not to submit false, misleading, or harmful information</li><li>Not to use our content, contacts, or pricing information for competing purposes</li></ul><h5>9. Intellectual Property</h5><p>All content on our website, such as images, logos, designs, text, and graphics, belongs to Viraaya Weddings and is protected by intellectual property laws. You may not use any of our content without our permission.</p><h5>10. Limitation of Liability</h5><p>Viraaya Weddings will not be liable for any indirect, incidental, or consequential losses arising from your use of our website or services.</p><h5>11. Third-Party Links</h5><p>Our website links to third-party sites. We do not control or endorse them and are not responsible for their content or practices.</p><h5>12. Changes to These Terms</h5><p>We may update these terms from time to time. The revised version will be posted on this page with a new “Last updated” date. Continued use of our services or website means you accept the changes.</p><h5>Contact Us</h5><p>For queries about these terms, please contact:</p><p><strong>Grievance Officer, Viraaya Weddings</strong><br>Email: <a href=\"mailto:support@viraayaweddings.com\">support@viraayaweddings.com</a><br>Phone: <a href=\"tel:+918130222141\">+91 81302 22141</a><br>Address: Chattarpur Mandir Rd, Ansal Villas, Satbari, New Delhi, Delhi - 110074</p>"
+ },
+ {
+  "path": "/about-us",
+  "before": "content=\"Learn how Viraaya Weddings' 11+ years of experience brings honest pricing, venue transparency &amp; expert planning to every destination wedding couple in India.\"",
+  "after": "content=\"Viraaya Weddings is a luxury destination wedding planner bringing honest pricing, venue transparency &amp; expert planning to couples across India.\""
+ },
+ {
+  "path": "/terms-of-use",
+  "before": "<meta name=\"description\" content=\"Viraaya Weddings\">",
+  "after": "<meta name=\"description\" content=\"The terms for using the Viraaya Weddings website and services: consultation bookings, fees, pricing, third-party venues, and your responsibilities.\">"
+ },
+ {
+  "path": "/terms-of-use",
+  "before": "<meta property=\"og:description\" content=\"Viraaya Weddings\">",
+  "after": "<meta property=\"og:description\" content=\"The terms for using the Viraaya Weddings website and services: consultation bookings, fees, pricing, third-party venues, and your responsibilities.\">"
+ },
+ {
+  "path": "/terms-of-use",
+  "before": "<meta name=\"twitter:description\" content=\"Viraaya Weddings\">",
+  "after": "<meta name=\"twitter:description\" content=\"The terms for using the Viraaya Weddings website and services: consultation bookings, fees, pricing, third-party venues, and your responsibilities.\">"
+ },
+ {
+  "path": "/terms-of-use",
+  "before": "<meta property=\"og:title\" content=\"Viraaya Weddings\">",
+  "after": "<meta property=\"og:title\" content=\"Terms of Use - Viraaya Weddings\">"
+ },
+ {
+  "path": "/terms-of-use",
+  "before": "<meta name=\"twitter:title\" content=\"Viraaya Weddings\">",
+  "after": "<meta name=\"twitter:title\" content=\"Terms of Use - Viraaya Weddings\">"
  }
 ]

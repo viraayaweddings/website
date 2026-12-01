@@ -80,7 +80,7 @@ test("an edited row is left alone and reported, and other paths are untouched", 
   const edited = "<p>Terms an admin rewrote in the panel.</p>";
   const result = transform(edited, "/terms-of-use");
   assert.equal(result.changed, false);
-  assert.equal(result.skipped.length, 1);
+  assert.equal(result.skipped.length, rulesFor("/terms-of-use").length);
   assert.equal(transform(rule.before, "/faqs").changed, false);
 });
 
