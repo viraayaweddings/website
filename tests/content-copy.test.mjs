@@ -53,6 +53,28 @@ test("a CRLF row is rewritten and keeps its line endings", () => {
   assert.ok(!/[^\r]\n/.test(result.html));
 });
 
+test("a row mixing CRLF and LF inside one paragraph is still rewritten", () => {
+  const rule = rules.find((r) => (r.before.match(/\n/g) ?? []).length >= 2);
+  let n = 0;
+  const mixed = rule.before.replace(/\n/g, () => (n++ % 2 ? "\n" : "\r\n"));
+  const result = transform(`<main>\r\n${mixed}\r\n</main>`, rule.path);
+  assert.equal(result.changed, true);
+  assert.ok(!result.skipped.includes(rule));
+  assert.ok(result.html.includes(rule.after.replace(/\n/g, "\r\n")));
+  assert.equal(transform(result.html, rule.path).changed, false);
+});
+
+test("no rule drops or adds a container element, except the two repairs", () => {
+  const blocks = (s) => (s.match(/<\/?(div|section|ul|li|h[1-6]|button)\b/g) ?? []).join();
+  const changed = rules.filter(
+    (r) => !/polic|terms/.test(r.path) && !r.before.includes("faqItem9") && blocks(r.before) !== blocks(r.after),
+  );
+  // The repairs put back the container boundary an earlier version of the
+  // Mission and Vision rules dropped; their `before` is that broken output.
+  assert.equal(changed.length, 2);
+  for (const repair of changed) assert.ok(rules.some((r) => r !== repair && r.after === repair.after));
+});
+
 test("an edited row is left alone and reported, and other paths are untouched", () => {
   const rule = rules.find((r) => r.path === "/terms-of-use");
   const edited = "<p>Terms an admin rewrote in the panel.</p>";

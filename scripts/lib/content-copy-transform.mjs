@@ -33,13 +33,18 @@ export function rulesFor(path) {
 }
 
 /**
- * Some cloned pages were stored with CRLF line endings; a rule written with
- * LF has to match them too, and its replacement keeps the row's ending.
+ * A rule matches whatever line endings the row has. Some cloned pages were
+ * stored with CRLF, and text pasted through the panel's editor can mix CRLF
+ * and LF inside one paragraph, so every newline in a rule matches either.
  */
-function variants(html, rule) {
-  if (!html.includes("\r\n") || !rule.before.includes("\n")) return [rule];
-  const crlf = (text) => text.replace(/\r?\n/g, "\r\n");
-  return [rule, { ...rule, before: crlf(rule.before), after: crlf(rule.after) }];
+function pattern(text) {
+  const escaped = text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\r?\n/g, "\\r?\\n");
+  return new RegExp(escaped, "g");
+}
+
+/** A replacement takes the row's own line ending. */
+function withEndings(html, text) {
+  return html.includes("\r\n") ? text.replace(/\r?\n/g, "\r\n") : text;
 }
 
 /**
@@ -54,19 +59,13 @@ export function transform(html, path) {
   const skipped = [];
 
   for (const rule of rulesFor(path)) {
-    let applied = false;
-    for (const variant of variants(current, rule)) {
-      if (current.includes(variant.before)) {
-        current = current.split(variant.before).join(variant.after);
-        applied = true;
-        break;
-      }
-      if (current.includes(variant.after)) {
-        applied = true;
-        break;
-      }
+    const before = pattern(rule.before);
+    if (before.test(current)) {
+      const after = withEndings(current, rule.after);
+      current = current.replace(before, () => after);
+    } else if (!pattern(rule.after).test(current)) {
+      skipped.push(rule);
     }
-    if (!applied) skipped.push(rule);
   }
 
   return { html: current, changed: current !== html, problems: [], skipped };

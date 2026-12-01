@@ -4,9 +4,9 @@
 | ----- | ----- |
 | Documentation version | 1.2.0 |
 | Project version | 0.1.0 |
-| Last updated | 2026-12-01T17:36:12.829Z |
-| Last audited commit | `428b4347` (`428b4347c89a403bce1fa0f21ab94455db5d689b`) |
-| Last sync run | 2026-12-01T17:36:12.829Z |
+| Last updated | 2026-12-01T17:42:45.616Z |
+| Last audited commit | `f27c903a` (`f27c903a5f610dbffc89ac929232d27484a160a7`) |
+| Last sync run | 2026-12-01T17:42:45.616Z |
 | Synchronization status | Run `npm run docs:validate` for current status |
 | Coverage scope | Admin panel (complete), public website (complete), worker/API/DB (complete) |
 
@@ -46,3 +46,4 @@
 | 2026-09-03 | `3110a18c` | Inventory re-synced | `npm run docs:sync` |
 | 2026-09-03 | `0e737cee` | Inventory re-synced | `npm run docs:sync` |
 | 2026-12-01 | `428b4347` | Inventory re-synced | `npm run docs:sync` |
+| 2026-12-01 | `f27c903a` | Inventory re-synced | `npm run docs:sync` |
