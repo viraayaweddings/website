@@ -22,6 +22,7 @@ export const STATIC_PUBLIC_ROUTES: readonly string[] = [
   "/blogs/traditional-vs-destination-wedding/",
   "/blogs/vijay-rashmika-udaipur-wedding-cost/",
   "/blogs/when-to-book-a-wedding-venue/",
+  "/cancellation-policy/",
   "/check-hotel-availability/",
   "/compare-hotel/",
   "/contact/",
@@ -283,6 +284,7 @@ export const STATIC_PUBLIC_ROUTES: readonly string[] = [
   "/real-weddings/kashyap-prachi/",
   "/real-weddings/ramneek-harleen/",
   "/real-weddings/rohan-aanya/",
+  "/refund-policy/",
   "/terms-of-use/",
   "/wedding-consultation/"
 ];

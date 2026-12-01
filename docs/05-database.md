@@ -479,6 +479,7 @@ A successful sign-in calls `clearRateLimit`.
 | `0006_integrity_and_provenance.sql` | content_version, plus constraints and provenance columns |
 | `0007_calculator_taxes.sql` | calculator_taxes |
 | `0008_venue_wedding_types.sql` | venue_types, `hotels.wedding_types` |
+| `0013_homepage_copy_2026_12.sql` | No schema change: moves the home hero slides to the December 2026 copy, field by field, only where a field still holds its seeded wording |
 
 Regenerate with `npm run db:generate` after editing `worker/db/schema.ts`;
 `drizzle.config.ts` writes here. Applied at runtime on first database access,

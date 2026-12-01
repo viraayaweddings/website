@@ -60,6 +60,8 @@ const PLANNING: Link[] = [
 const USEFUL: Link[] = [
   { href: "/privacy-policy", label: "Privacy Policy" },
   { href: "/terms-of-use", label: "Terms Of Use" },
+  { href: "/cancellation-policy", label: "Cancellation Policy" },
+  { href: "/refund-policy", label: "Refund Policy" },
   { href: "/cookie-preference-policy", label: "Cookie Preferences" },
 ];
 

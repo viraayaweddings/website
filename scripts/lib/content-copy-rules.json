@@ -1,0 +1,757 @@
+[
+ {
+  "path": "/",
+  "before": "fs-48 fw-100 text-white\">Estimate Your Destination Wedding Cost</h2>",
+  "after": "fs-48 fw-100 text-white\">Plan Your Perfect Celebration with a Luxury Wedding Planner</h2>"
+ },
+ {
+  "path": "/",
+  "before": "fs-16\">Get a clear understanding of your wedding budget before you commit. Use our venue cost calculator to receive a personalised estimate based on your ceremony details.</p>",
+  "after": "fs-16\">Your forever begins with extraordinary style. Viraaya Weddings helps you find the perfect setting to celebrate your most cherished moments.</p>"
+ },
+ {
+  "path": "/",
+  "before": "text-uppercase\">View Your Estimate</a>",
+  "after": "text-uppercase\">Discover Your Venue!</a>"
+ },
+ {
+  "path": "/",
+  "before": "fs-48 fw-100 text-white\">Get Direction on Wedding Planning</h2>",
+  "after": "fs-48 fw-100 text-white\">Create Timeless Wedding Celebrations and Emotions</h2>"
+ },
+ {
+  "path": "/",
+  "before": "fs-16\">Speak with an experienced wedding planner who can guide you through vendor selection, budget planning and choosing the right venue category for your celebration.</p>",
+  "after": "fs-16\">At Viraaya Weddings, we don’t just plan weddings; we create timeless celebrations with love, laughter, and emotions.</p>"
+ },
+ {
+  "path": "/",
+  "before": "text-uppercase\">Book a Call</a>",
+  "after": "text-uppercase\">Schedule a Consultation</a>"
+ },
+ {
+  "path": "/",
+  "before": "fs-48 fw-100 text-white\">Take Your Vows at a Venue as Extraordinary as You</h2>",
+  "after": "fs-48 fw-100 text-white\">Take Your Vows Elegantly and Beautifully at a Luxury Wedding Venue!</h2>"
+ },
+ {
+  "path": "/",
+  "before": "fs-16\">Viraaya Weddings is an intelligent wedding planning platform connecting families with exceptional destination wedding venues across India.</p>",
+  "after": "fs-16\">Make your promise of forever truly magical in an extraordinary, heritage setting.</p>"
+ },
+ {
+  "path": "/",
+  "before": "fw-500\">250+ Verified Luxury Wedding Venues</h5>",
+  "after": "fw-500\">250+ Luxury Wedding Venues</h5>"
+ },
+ {
+  "path": "/",
+  "before": "decoding=\"async\" loading=\"lazy\">One-On-One Consultations",
+  "after": "decoding=\"async\" loading=\"lazy\">Wedding Planning Sessions"
+ },
+ {
+  "path": "/",
+  "before": "<p>At Viraaya Weddings, we offer a carefully selected portfolio of India wedding venues suited for intimate gatherings, large-scale celebrations and multi-ceremony weddings.</p>",
+  "after": "<p>At Viraaya Weddings, we offer handpicked venues across India, perfect for celebrations, large-scale gatherings, and multi-day ceremonies.</p>"
+ },
+ {
+  "path": "/",
+  "before": "fs-16\">Begin your planning with a senior destination wedding planner.</p>",
+  "after": "fs-16\">Begin your journey with a <strong>luxury wedding planner</strong> by your side.</p>"
+ },
+ {
+  "path": "/",
+  "before": "text-maroon-900-80\">If you are in the early stages of planning and unsure about your hotel budget, our Venue Cost Calculator provides a practical starting estimate.</p>",
+  "after": "text-maroon-900-80\">If you are unsure about your hotel budget, Viraaya Weddings provides you with an estimate of the cost using a venue cost calculator.</p>"
+ },
+ {
+  "path": "/",
+  "before": "text-maroon-900-80\">Enter your details to receive a personalised cost estimate before moving ahead with detailed venue discussions.</p>",
+  "after": "text-maroon-900-80\">Enter your details to receive personalised guidance on your budget before moving ahead with detailed venue discussions.</p>"
+ },
+ {
+  "path": "/",
+  "before": "fs-14\">Share your expected guest count, shortlisted hotels and preferred dates to begin building a realistic cost overview.</p>",
+  "after": "fs-14\">Provide your details such as city, number of guests, budget, type of venue, and the date of the wedding to get the estimated cost.</p>"
+ },
+ {
+  "path": "/",
+  "before": "aria-label=\"Receive an  Estimate\"",
+  "after": "aria-label=\"Get An Estimate\""
+ },
+ {
+  "path": "/",
+  "before": "mb-6\">Receive an  Estimate</h4>",
+  "after": "mb-6\">Get An Estimate</h4>"
+ },
+ {
+  "path": "/",
+  "before": "fs-14\">Get an instant estimated hotel cost based on your inputs, giving you a clear sense of the expected investment.</p>",
+  "after": "fs-14\">The calculator will calculate the estimate of the venue cost for you before the actual expenditure.</p>"
+ },
+ {
+  "path": "/",
+  "before": "aria-label=\"Review Your Options\"",
+  "after": "aria-label=\"Evaluate Your Options\""
+ },
+ {
+  "path": "/",
+  "before": "mb-6\">Review Your Options</h4>",
+  "after": "mb-6\">Evaluate Your Options</h4>"
+ },
+ {
+  "path": "/",
+  "before": "fs-14\">See how different venue selections and date combinations may influence your overall wedding budget.</p>",
+  "after": "fs-14\">In order to make your decision, compare wedding venues based on your budget. Ensure your estimate matches.</p>"
+ },
+ {
+  "path": "/",
+  "before": "aria-label=\"Plan With Confidence\"",
+  "after": "aria-label=\"Plan With Assurance\""
+ },
+ {
+  "path": "/",
+  "before": "mb-6\">Plan With Confidence</h4>",
+  "after": "mb-6\">Plan With Assurance</h4>"
+ },
+ {
+  "path": "/",
+  "before": "fs-14\">Move forward with venue and date decisions backed by realistic pricing expectations from the start.</p>",
+  "after": "fs-14\">Select your wedding venue and date knowing how much you will be paying from the very beginning.</p>"
+ },
+ {
+  "path": "/",
+  "before": "loading=\"lazy\"></span>Flexible Checks Across Your Chosen Venues</div>",
+  "after": "loading=\"lazy\"></span>Venue List According to Budget</div>"
+ },
+ {
+  "path": "/",
+  "before": "loading=\"lazy\"></span>Managed Coordination with Shortlisted Venues</div>",
+  "after": "loading=\"lazy\"></span>Pricing Without Any Hidden Charges</div>"
+ },
+ {
+  "path": "/",
+  "before": "loading=\"lazy\"></span>Verified Availability for Your Selected Dates</div>",
+  "after": "loading=\"lazy\"></span>Accommodation for Guests</div>"
+ },
+ {
+  "path": "/",
+  "before": "loading=\"lazy\"></span>Suitable Venue and Date Alternatives Provided</div>",
+  "after": "loading=\"lazy\"></span>Step-by-Step Planning Guide</div>"
+ },
+ {
+  "path": "/",
+  "before": "loading=\"lazy\"></span>Align Your Venue with Your Vision</div>",
+  "after": "loading=\"lazy\"></span>Arrangement of Travel and Transfers</div>"
+ },
+ {
+  "path": "/",
+  "before": "loading=\"lazy\"></span>Define a Clear and Realistic Budget</div>",
+  "after": "loading=\"lazy\"></span>Decorations and Theme Planning</div>"
+ },
+ {
+  "path": "/",
+  "before": "loading=\"lazy\"></span>Receive a Structured Planning Roadmap</div>",
+  "after": "loading=\"lazy\"></span>Catering and Menu Planning</div>"
+ },
+ {
+  "path": "/",
+  "before": "loading=\"lazy\"></span>Resolve Vendor and Pricing Questions</div>",
+  "after": "loading=\"lazy\"></span>Consultation Throughout the Process</div>"
+ },
+ {
+  "path": "/",
+  "before": "<p>Explore the dream weddings we’ve helped bring to life. Our team carefully matches wedding destinations to each family’s cultural values, traditions and celebration style.</p>",
+  "after": "<p>Experience your dream wedding through the services of a luxury wedding planner who will help you combine your destination, family cultural values, and traditions.</p>"
+ },
+ {
+  "path": "/about-us",
+  "before": "<p>A wedding should begin with excitement, not uncertainty. But for most families, it doesn&#039;t, at least not at first.<br />\n<br />\nInstead, it feels like endless back-and-forth calls, a lack of clarity, and the nagging worry that you might not be making the right choice. That&#039;s exactly why Viraaya Weddings was created to simplify wedding venue discovery, bring transparency to pricing, and help families make informed booking decisions with confidence.<br />\n<br />\nThe confusion, the time lost, and the constant tussle of not knowing if you&#039;re getting a fair deal. After seeing this pattern repeat across hundreds of families, it became clear that this wasn’t a one-off problem; it was the system. Having witnessed this firsthand, Sahil built Viraaya Weddings to address this one critical step: helping families find the right hotel, negotiate with confidence, and begin their wedding planning on solid ground.</p>",
+  "after": "<p>Viraaya Weddings began with the intention of helping couples make their luxury wedding dreams come true. As a <strong>luxury wedding planner</strong>, we believe beautiful weddings are those that feel true to the families celebrating them. However, sometimes that wedding excitement turns into uncertainty because of the venues, decor, schedule, guest count, and the thought that you might not be making the right choice.<br />\n<br />\nViraaya Weddings understands that every family wants a grand celebration where every ritual, every blessing, and every generation feels honoured. So, we started Viraaya Weddings to do things differently. Viraaya Weddings is a <strong>luxury wedding planner</strong> that assists couples throughout their journey of choosing the right destination, budget, guest count, decor, and theme, so that their wedding becomes the best memory of their life. We have over three years of experience and have managed 250+ destination weddings.<br />\n<br />\nBefore we suggest a destination, we understand our clients’ needs and circumstances so that we can provide them with a celebration that reflects their honour, values, and traditions.</p>"
+ },
+ {
+  "path": "/about-us",
+  "before": "<em>To empower families to navigate one of the earliest and most challenging steps of destination wedding planning: selecting the perfect venue.</em>\n                                </div>\n                                                                                        <div class=\"all-p-tag\" data-aos=\"fade-up\">\n                                                                                                                        <p>Too many families lose hours and peace of mind to opaque pricing and endless venue calls. We&#039;re here to flip this equation.<br />\nViraaya Weddings helps you find and book the right destination wedding venue with complete transparency, fair pricing and guaranteed better inclusions from the hotel. We don’t just help you book a venue; instead, we make sure you know exactly why it’s the right one. No hidden surprises or undue pressure, just honest guidance from people who&#039;ve spent over a decade in this industry, so you can plan your wedding with confidence right from day one.</p>",
+  "after": "<em>At Viraaya Weddings, it is our goal to make each wedding celebration memorable for couples and their loved ones.</em>\n<p>At Viraaya, every luxury wedding celebration is made full of love and elegance. We feel that marriage is not just any special event; rather, it is an amalgamation of two souls, two families, two cultures, two traditions, and two personalities, making a beginning of their life journey together. As a luxury wedding planner, our commitment is to provide our clients with a luxury wedding celebration full of love, excitement, and grandeur.<br />\n<br />\nOur team understands that a wedding away from home requires careful planning, attention to detail, and cultural knowledge. Above all, the main focus of our luxury wedding planners is to create weddings that will be remembered forever.</p>"
+ },
+ {
+  "path": "/about-us",
+  "before": "<em>To be the trusted destination for planning destination weddings, helping Indian and regional families create their most important day with confidence and ease.</em>\n                                </div>\n                                                                                        <div class=\"all-p-tag\" data-aos=\"fade-up\">\n                                                                                                                        <p>We&#039;re building something the wedding industry has long needed: a space families can truly rely on.<br />\nWe want to change how weddings are planned in India, where transparency is the baseline expected. Our goal is to support over 1 lakh+ families and be a part of at least 10,000 weddings every year, not just as a booking platform, but as a trusted partner through one of life&#039;s biggest celebrations. Every recommendation we make is rooted in experience, honesty and a genuine commitment to getting it right for you.<br />\nAt Viraaya Weddings, our understanding comes from years of hands-on experience with real wedding bookings, across families, venues and negotiations.</p>",
+  "after": "<em>Viraaya Weddings is a luxury wedding planner with a trusted name in the luxury wedding planning industry, known for incredible celebrations, elegance, creativity, and a personal touch.</em>\n<p>Viraaya Weddings has the vision to create a benchmark in the wedding industry. We envision a future where every wedding will be a memorable experience. We do not just organise a wedding but also create stories and emotions around it.<br />\n<br />\nAs a <strong>luxury wedding planner</strong>, we aim to make an extraordinary venue a magical wedding place for our clients. We add more meaning, personalisation, and a seamless experience through luxury, comfort, and creativity. At Viraaya Weddings, we feel that every couple deserves a wedding that belongs to them completely, with no worries at all.<br />\n<br />\nViraaya Weddings aims to become one of the most trusted names in the wedding industry and a leading <strong>luxury wedding planner</strong> in India, where couples from all across India come to us to plan their luxurious wedding at the lowest estimated cost.</p>"
+ },
+ {
+  "path": "/about-us",
+  "before": "<p data-aos=\"fade-up\">We simplify the process and take the pressure off your shoulders. Sit with us to share your budget, vision and priorities, and watch us get to work.</p>",
+  "after": "<p data-aos=\"fade-up\">Viraaya Weddings is a <strong>luxury wedding planner</strong> that provides personal attention to make your wedding unforgettable, with elegance, creativity, and perfection.</p>"
+ },
+ {
+  "path": "/about-us",
+  "before": "  Venue Shortlisting\n",
+  "after": "  Venue Selection\n"
+ },
+ {
+  "path": "/about-us",
+  "before": "  We carefully curate venues that match your budget, guest count and vision, saving you hours of research and guesswork.\n",
+  "after": "  We help couples find the perfect wedding venue that matches their vision, budget, and style.\n"
+ },
+ {
+  "path": "/about-us",
+  "before": "  We negotiate directly with properties on your behalf, so you don’t end up paying more than you should.\n",
+  "after": "  Viraaya Weddings negotiates the price terms directly with vendors to secure the best deal for our clients.\n"
+ },
+ {
+  "path": "/about-us",
+  "before": "  Property Recce\n",
+  "after": "  Vendor Management\n"
+ },
+ {
+  "path": "/about-us",
+  "before": "  We arrange site visits so you can visualise the venue before making any final commitments.\n",
+  "after": "  Our team ensures we connect you with the best caterers, photographers, decorators, and other professionals.\n"
+ },
+ {
+  "path": "/about-us",
+  "before": "  Better Deals, Better Inclusions\n",
+  "after": "  Transparency\n"
+ },
+ {
+  "path": "/about-us",
+  "before": "  From complimentary rooms to F&amp;B upgrades, we work to get you more from every booking.\n",
+  "after": "  While assisting you from start to finish, we don’t hide any charges and stay transparent throughout the planning process.\n"
+ },
+ {
+  "path": "/about-us",
+  "before": "  Complete Transparency\n",
+  "after": "  Budget Management\n"
+ },
+ {
+  "path": "/about-us",
+  "before": "  Every cost, every clause, every inclusion, laid out clearly, with no hidden surprises.\n",
+  "after": "  As a destination wedding planner, we help you with budget management throughout the process and ensure that the expenses are within your budget.\n"
+ },
+ {
+  "path": "/about-us",
+  "before": "Alongside our personal services, built for today&#039;s wedding-planning industry, we&#039;ve developed a suite of smart tools that give you instant answers, right when you need them.",
+  "after": "Viraaya Weddings believes every couple deserves a celebration of extraordinary love, fun, and excitement. As a destination wedding planner, we combine creativity, transparency, and personalised attention for each client."
+ },
+ {
+  "path": "/about-us",
+  "before": "aria-label=\"Venue Matchmaking\"",
+  "after": "aria-label=\"Client-First Approach\""
+ },
+ {
+  "path": "/about-us",
+  "before": "data-aos=\"fade-up\">Venue Matchmaking</h5>",
+  "after": "data-aos=\"fade-up\">Client-First Approach</h5>"
+ },
+ {
+  "path": "/about-us",
+  "before": "data-aos=\"fade-up\">Get venue recommendations tailored to your requirements in seconds.</p>",
+  "after": "data-aos=\"fade-up\">We take a client-first approach as we listen, guide, and support you every step of the way.</p>"
+ },
+ {
+  "path": "/about-us",
+  "before": "data-aos=\"fade-up\">Understand your likely spending upfront, without waiting for a callback.</p>",
+  "after": "data-aos=\"fade-up\">We help you estimate your wedding budget with ease and transparency.</p>"
+ },
+ {
+  "path": "/about-us",
+  "before": "aria-label=\"Live Venue Availability Check Service\"",
+  "after": "aria-label=\"Trusted Vendor Network\""
+ },
+ {
+  "path": "/about-us",
+  "before": "data-aos=\"fade-up\">Live Venue Availability Check Service</h5>",
+  "after": "data-aos=\"fade-up\">Trusted Vendor Network</h5>"
+ },
+ {
+  "path": "/about-us",
+  "before": "data-aos=\"fade-up\">Know what&#039;s available for your dates instantly, without any redundant back-and-forth calls.</p>",
+  "after": "data-aos=\"fade-up\">We collaborate with selected vendors and industry professionals to ensure quality.</p>"
+ },
+ {
+  "path": "/about-us",
+  "before": "<p>Backed by over a decade of industry experience, Viraaya Weddings brings together the speed of smart technology and the honesty of people who genuinely know this industry, so every decision you make feels well-informed and completely confident.<br />\n<br />\nBecause when the first step feels right, everything that follows becomes easier and far more joyful.</p>",
+  "after": "<p><strong>Backed by over a decade</strong><br />\nAt Viraaya Weddings, we help you plan your dream wedding while keeping everything within budget, preferences, and expectations. From the first conversation to the final celebration, we make every detail count.<br />\n<br />\nYour dream wedding starts with Viraaya Weddings. Explore every possibility and plan every detail without any worries.</p>"
+ },
+ {
+  "path": "/about-us",
+  "before": "<p><strong>Let us help you write your story.</strong></p>",
+  "after": "<p><strong>Let us help you create your dream wedding!</strong></p>"
+ },
+ {
+  "path": "/about-us",
+  "before": "class=\"btn\">Book an Expert Consultation</a>",
+  "after": "class=\"btn\">Wedding Consultation</a>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "Check Hotel <span class=\"fw-600 text-primary\">Availability</span>\n",
+  "after": "Lock In Your Dream Venue <span class=\"fw-600 text-primary\">Without the Chase</span>\n"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "text-black\">Select Your Hotels</h5>",
+  "after": "text-black\">Shortlist Venues</h5>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "<p>Choose 1, 3, or 5 wedding venues you'd like us to check from our curated list of premium properties.</p>",
+  "after": "<p>Pick a few luxurious wedding properties from our handpicked collection of India’s finest hotels and palaces.</p>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "text-black\">Choose Preferred Dates</h5>",
+  "after": "text-black\">Choose an Ideal Date</h5>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "<p>Provide up to three date options per hotel to maximise the chance of finding your perfect slot.</p>",
+  "after": "<p>Provide up to three preferred dates per property to help you secure your favourite venue.</p>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "text-black\">Confirmation Report</h5>",
+  "after": "text-black\">Receive Report</h5>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "<p>Our team directly contacts hotel management and delivers a detailed availability report within 48 hours.</p>",
+  "after": "<p>Our specialists ask hotel leadership directly to confirm availability and report within 2 days.</p>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "text-black\">Decide Smarter, Faster</h5>",
+  "after": "text-black\">Book With Clarity</h5>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "<p>Avoid endless back-and-forth with hotels. Know your options instantly and plan with full confidence.</p>",
+  "after": "<p>Compare real-time venue availability at a glance and move forward with confidence.</p>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "Before You Plan\n",
+  "after": "Clarity Comes\n"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "d-inline-block\">Plan Better</span>",
+  "after": "d-inline-block\">Before Celebration</span>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "Planning a wedding requires certainty — especially when it comes to venue availability.<br>\n                        Share your preferred hotel and up to three date options, and our team will coordinate directly with the hotel to verify availability.<br>\n                        You'll receive a professionally prepared availability report within 48 hours, helping you plan with confidence.",
+  "after": "Every unforgettable wedding begins with a clear mindset and securing the right property on the right dates. Tell us which venue has caught your eye, give us a few dates, and we will leverage our direct hospitality contacts to verify rooms, venue, decor, theme, and catering."
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "</span> Real-time availability verification with hotels</li>",
+  "after": "</span> Check real-time availability straight from the venue decision-maker</li>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "</span> Option to submit up to <strong>3 preferred dates</strong></li>",
+  "after": "</span> Shortlist at least <strong>3 dates</strong> before submission</li>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "</span> Professional availability report delivered within <strong>48 hours</strong></li>",
+  "after": "</span> Get a decision-ready availability report within <strong>48 hours</strong></li>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "</span> Saves time and avoids uncertainty in venue planning</li>",
+  "after": "</span> Save weeks of follow-ups and the risk of missing out on your venue</li>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "Where Venue Booking <span class=\"fw-600 text-primary\">Gets Difficult</span>",
+  "after": "Securing a Wedding Venue <span class=\"fw-600 text-primary\">Is Not Easy</span>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "<p class=\"fw-300 text-deep-maroon-80 mt-md-4 mb-2\">Let’s break down what usually happens when families start planning their wedding. This is one of the first decisions you make, one of your biggest budget allocations and often the part that takes the most effort.</p>",
+  "after": "<p class=\"fw-300 text-deep-maroon-80 mt-md-4 mb-2\">Choosing the right venue is the biggest decision and a large investment in the wedding journey. This is where families hit a wall before planning even begins, because the venue takes the largest share of the budget and the most effort.</p>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "font-family03\">Unclear Contact Information</h5>",
+  "after": "font-family03\">Hidden Costs and Unclear Pricing</h5>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "<p>Every resort, luxury hotel and palace property has its own wedding team. But when you try to find them, a quick search usually just takes you back to the same venue information with no clear way to reach the right person.</p>",
+  "after": "<p>Make sure you understand the entire pricing and that nothing is hidden, because venue packages may come with additional charges.</p>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "font-family03\">Misrouted Inquiries</h5>",
+  "after": "font-family03\">Difficulty Comparing Services</h5>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "<p>Even when you do find contact details, you rarely get through to the right team. You’re passed between departments, redirected multiple times and often end up at the hotel desk, a line that’s always busy and not meant for wedding planning.</p>",
+  "after": "<p>Every venue offers different spaces, amenities, policies, and charges. Not knowing what’s included and what’s not can make comparison difficult.</p>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "font-family03\">Slow Email Conversations</h5>",
+  "after": "font-family03\">Time-Consuming Negotiations</h5>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "<p>If you give up and use a contact form or email, the process slows down even more. What should be a simple conversation turns into long, delayed back-and-forth exchanges, making it harder to move things forward.</p>",
+  "after": "<p>Contacting multiple venues, discussing packages, and negotiating prices can take up valuable time that families would rather spend with each other.</p>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "py-3 h-auto mt-3\">Browse Our Indian Venues</a>",
+  "after": "py-3 h-auto mt-3\">Explore Our Indian Venues</a>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "Understanding Your Destination Wedding Venue <span class=\"fw-600\">Options</span>",
+  "after": "Explore the Perfect Venue for <span class=\"fw-600\">Your Dream Wedding</span>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "<p><p>Most of the families we partner with end up deciding between these three types of destination wedding venues:</p></p>",
+  "after": "<p><p>Viraaya Weddings is a destination wedding planner that reflects your style, personality, and vision. If you are imagining a royal wedding, choosing the right wedding planner makes all the difference.</p></p>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "text-uppercase\">Palatial</div>",
+  "after": "text-uppercase\">Royal Palaces &amp; Heritage Venues</div>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "<p>Heritage palaces and estates that offer grandeur, character and a larger-than-life setting for your celebrations.</p>",
+  "after": "<p>Celebrate your day in royal palaces, heritage venues, and magnificent estates. These venues show timeless architecture, regal charm, and a majestic wedding experience.</p>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "text-uppercase\">Resort Properties</div>",
+  "after": "text-uppercase\">Luxury Resorts</div>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "<p>Sprawling resorts designed for destination weddings, with multiple venues, open spaces and a more relaxed, immersive experience.</p>",
+  "after": "<p>As a luxury wedding planner, we suggest luxury resorts that offer breathtaking views, spacious lawns, and beautiful poolside areas.</p>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "text-uppercase\">Luxury Hotels</div>",
+  "after": "text-uppercase\">Beachside Wedding Venues</div>"
+ },
+ {
+  "path": "/check-hotel-availability",
+  "before": "<p>High-end hotel properties that offer structured spaces, strong service and a seamless experience.</p>",
+  "after": "<p>Exchange vows at beachside wedding venues with a golden sunset and a stunning ocean.</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "fs-40 fw-200 text-white\">Book a Private <br><span class=\"fw-600\">Consultation</span></h1>",
+  "after": "fs-40 fw-200 text-white\">Plan Your Luxury <br><span class=\"fw-600\">Dream Wedding</span></h1>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p class=\"text-white\"><p>Stop guessing and start planning with clarity. In this one-on-one call, a senior wedding expert helps you lock in the right strategy, shortlist destinations, and get a realistic budget in place. You’ll leave knowing exactly what to do next.</p>",
+  "after": "<p class=\"text-white\"><p>Need a <strong>luxury wedding planner</strong> to help make your dream wedding extraordinary? Viraaya Weddings is for you. We help with guest counts, destination shortlists, decor, and venues.</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "Book Your <span class=\"fw-600 text-primary\">Consultation Slot</span></h2>",
+  "after": "Book Your <span class=\"fw-600 text-primary\">Consultation Session</span></h2>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "What’s Included in the <span class=\"fw-600 text-primary\">Consultation</span></h3>",
+  "after": "Services Included in the <span class=\"fw-600 text-primary\">Consultation</span></h3>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p>Here are Some Points at a Glance about What is Being Delivered by our Experienced Experts Under this Consultation Plan.</p>",
+  "after": "<p>Our team members will help you every step of the way. Here’s a quick look at the services you will receive.</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "fs-18 text-maroon-900\">Wedding Vision Clarity</h4>",
+  "after": "fs-18 text-maroon-900\">Clear Wedding Concept</h4>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p>Understand the right wedding format—destination, palace,<br>resort, or luxury hotel—based on your expectations.</p>",
+  "after": "<p>Viraaya Weddings, the <strong>luxury wedding planner</strong>, will help you choose the right destination, location, venue, setting, and style that matches your dream.</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "fs-18 text-maroon-900\">Budget &amp; Scale Guidance</h4>",
+  "after": "fs-18 text-maroon-900\">Budget and Transparency</h4>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p>Get realistic budget ranges aligned with guest count,<br>venues, and experience level.</p>",
+  "after": "<p>We share the right cost estimation and do not hide any charges from our clients.</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "fs-18 text-maroon-900\">Venue &amp; Experience Direction</h4>",
+  "after": "fs-18 text-maroon-900\">Venue Roadmap</h4>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p>Recommendations on suitable hotels, destinations, and<br>wedding flow based on feasibility.</p>",
+  "after": "<p>Our team will assist in selecting the right venues, destinations, and properties.</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "Book Your Consultation <span class=\"fw-600 text-primary\">Slot</span></h2>",
+  "after": "Schedule Your Planning <span class=\"fw-600 text-primary\">Call</span></h2>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "                                            <div class=\"accordion-item active\">\n                    <h2 class=\"accordion-header font-family01\">\n                        <button class=\"accordion-button \" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#faqItem1\">Where are most of your guest travelling from ?</button>\n                    </h2>\n                    <div id=\"faqItem1\" class=\"accordion-collapse collapse show\" data-bs-parent=\"#weddingFAQ\">\n                        <div class=\"accordion-body\"><p><p>This directly impacts logistics, room planning and overall convenience for your guests. A destination that works well geographically can make a big difference to attendance and experience. It also helps us recommend locations that are practical, not just visually appealing.</p></p></div>\n                    </div>\n                </div>\n                                <div class=\"accordion-item \">\n                    <h2 class=\"accordion-header font-family01\">\n                        <button class=\"accordion-button collapsed\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#faqItem2\">What This Consultation Covers</button>\n                    </h2>\n                    <div id=\"faqItem2\" class=\"accordion-collapse collapse \" data-bs-parent=\"#weddingFAQ\">\n                        <div class=\"accordion-body\"><p><p>Wedding planning can get overwhelming very quickly. You might not know where to start, or you may already have a few ideas and just need someone to tell you if you&rsquo;re on the right track. This consultation is designed to give you that clarity.</p></p></div>\n                    </div>\n                </div>\n                                <div class=\"accordion-item \">\n                    <h2 class=\"accordion-header font-family01\">\n                        <button class=\"accordion-button collapsed\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#faqItem3\">Wedding Vision Clarity</button>\n                    </h2>\n                    <div id=\"faqItem3\" class=\"accordion-collapse collapse \" data-bs-parent=\"#weddingFAQ\">\n                        <div class=\"accordion-body\"><p><p>Receive expert guidance from a senior wedding consultant with over ten years of experience in luxury and destination weddings. We walk you through destination options and venue types, from palaces to luxury hotels and resorts.</p></p></div>\n                    </div>\n                </div>\n                                <div class=\"accordion-item \">\n                    <h2 class=\"accordion-header font-family01\">\n                        <button class=\"accordion-button collapsed\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#faqItem4\">Budget Support</button>\n                    </h2>\n                    <div id=\"faqItem4\" class=\"accordion-collapse collapse \" data-bs-parent=\"#weddingFAQ\">\n                        <div class=\"accordion-body\"><p><p>Understand what your wedding will realistically cost. We break down your budget, align it with expectations, and leverage Viraaya Weddings' negotiated pricing to plan your celebration with confidence.</p></p></div>\n                    </div>\n                </div>\n                                <div class=\"accordion-item \">\n                    <h2 class=\"accordion-header font-family01\">\n                        <button class=\"accordion-button collapsed\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#faqItem5\">Planning Your Recce Visit</button>\n                    </h2>\n                    <div id=\"faqItem5\" class=\"accordion-collapse collapse \" data-bs-parent=\"#weddingFAQ\">\n                        <div class=\"accordion-body\"><p><p>Know exactly how to approach your venue visits. We guide you on what to look for, which questions to ask and how to evaluate options so you can make confident decisions.</p></p></div>\n                    </div>\n                </div>\n                                <div class=\"accordion-item \">\n                    <h2 class=\"accordion-header font-family01\">\n                        <button class=\"accordion-button collapsed\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#faqItem6\">You Don’t Know Where to Start</button>\n                    </h2>\n                    <div id=\"faqItem6\" class=\"accordion-collapse collapse \" data-bs-parent=\"#weddingFAQ\">\n                        <div class=\"accordion-body\"><p><p>You know you want a destination wedding, but everything after that feels unclear. Which city makes sense, how do you shortlist venues, when do you start booking vendors and what actually matters first? It’s easy to feel stuck before you even begin. In this consultation, our expert helps you break things down into simple, clear steps so you&rsquo;re not stumbling your way through the process.</p></p></div>\n                    </div>\n                </div>\n                                <div class=\"accordion-item \">\n                    <h2 class=\"accordion-header font-family01\">\n                        <button class=\"accordion-button collapsed\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#faqItem7\">You’re Confused Between What to Pick</button>\n                    </h2>\n                    <div id=\"faqItem7\" class=\"accordion-collapse collapse \" data-bs-parent=\"#weddingFAQ\">\n                        <div class=\"accordion-body\"><p><p>You’ve done your research and shortlisted a few venues or destinations, but now everything looks equally good. The more you read, the more confusing it gets, and most information online feels either exaggerated or incomplete. Instead of going in circles, our expert helps you compare your options properly based on your priorities, so you can make a decision that feels right from the start.</p></p></div>\n                    </div>\n                </div>\n                                <div class=\"accordion-item \">\n                    <h2 class=\"accordion-header font-family01\">\n                        <button class=\"accordion-button collapsed\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#faqItem8\">You’re Tired of Uncertain Budgets</button>\n                    </h2>\n                    <div id=\"faqItem8\" class=\"accordion-collapse collapse \" data-bs-parent=\"#weddingFAQ\">\n                        <div class=\"accordion-body\"><p><p>Every time you ask for a quote, the numbers change. Different planners, different vendors, different estimates, and none of it feels reliable. It becomes difficult to understand what you should actually expect to spend. In this consultation, our expert gives you a clear, realistic budget based on your vision, backed by direct hospitality partnerships. That means you get access to negotiated pricing and a more accurate final closing budget, not just rough estimates.</p></p></div>\n                    </div>\n                </div>\n                                <div class=\"accordion-item \">\n                    <h2 class=\"accordion-header font-family01\">\n                        <button class=\"accordion-button collapsed\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#faqItem9\">You Need Some Reassurance</button>\n                    </h2>\n                    <div id=\"faqItem9\" class=\"accordion-collapse collapse \" data-bs-parent=\"#weddingFAQ\">\n                        <div class=\"accordion-body\"><p><p>You might already have a strong vision and know exactly what you want. But when it comes to making final decisions, there’s some hesitation. What if there’s a better option or something you’ve missed? That’s where this consultation helps. Our industry expert reviews your plan, validates your choices, and gives you the confidence that everything you&rsquo;re deciding is aligned with how destination weddings actually work.</p></p></div>\n                    </div>\n                </div>\n",
+  "after": "                <div class=\"accordion-item active\">\n                    <h2 class=\"accordion-header font-family01\">\n                        <button class=\"accordion-button \" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#faqItem1\">Your Wedding Vision</button>\n                    </h2>\n                    <div id=\"faqItem1\" class=\"accordion-collapse collapse show\" data-bs-parent=\"#weddingFAQ\">\n                        <div class=\"accordion-body\"><p>Tell us what kind of celebration you want. This will help us understand the style you want.</p></div>\n                    </div>\n                </div>\n                <div class=\"accordion-item \">\n                    <h2 class=\"accordion-header font-family01\">\n                        <button class=\"accordion-button collapsed\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#faqItem2\">Preferred Destinations</button>\n                    </h2>\n                    <div id=\"faqItem2\" class=\"accordion-collapse collapse \" data-bs-parent=\"#weddingFAQ\">\n                        <div class=\"accordion-body\"><p>Share any cities or luxury destinations you are considering for your wedding. We’ll help you narrow down what’s practical.</p></div>\n                    </div>\n                </div>\n                <div class=\"accordion-item \">\n                    <h2 class=\"accordion-header font-family01\">\n                        <button class=\"accordion-button collapsed\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#faqItem3\">Expected Guest Count</button>\n                    </h2>\n                    <div id=\"faqItem3\" class=\"accordion-collapse collapse \" data-bs-parent=\"#weddingFAQ\">\n                        <div class=\"accordion-body\"><p>Tell us your expected guest count so that we can decide which venues can host you comfortably.</p></div>\n                    </div>\n                </div>\n                <div class=\"accordion-item \">\n                    <h2 class=\"accordion-header font-family01\">\n                        <button class=\"accordion-button collapsed\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#faqItem4\">Tentative Wedding Dates</button>\n                    </h2>\n                    <div id=\"faqItem4\" class=\"accordion-collapse collapse \" data-bs-parent=\"#weddingFAQ\">\n                        <div class=\"accordion-body\"><p>Give us your preferred dates or months so we can check availability and how pricing changes with the season.</p></div>\n                    </div>\n                </div>\n                <div class=\"accordion-item \">\n                    <h2 class=\"accordion-header font-family01\">\n                        <button class=\"accordion-button collapsed\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#faqItem5\">Your Estimated Budget</button>\n                    </h2>\n                    <div id=\"faqItem5\" class=\"accordion-collapse collapse \" data-bs-parent=\"#weddingFAQ\">\n                        <div class=\"accordion-body\"><p>Tell us your estimated budget so we can suggest realistic venues and options.</p></div>\n                    </div>\n                </div>\n                <div class=\"accordion-item \">\n                    <h2 class=\"accordion-header font-family01\">\n                        <button class=\"accordion-button collapsed\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#faqItem6\">Venue &amp; Hotel Preferences</button>\n                    </h2>\n                    <div id=\"faqItem6\" class=\"accordion-collapse collapse \" data-bs-parent=\"#weddingFAQ\">\n                        <div class=\"accordion-body\"><p>Mention any places you have seen or visited, and what you want from a venue.</p></div>\n                    </div>\n                </div>\n                <div class=\"accordion-item \">\n                    <h2 class=\"accordion-header font-family01\">\n                        <button class=\"accordion-button collapsed\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#faqItem7\">Your Wedding Priorities</button>\n                    </h2>\n                    <div id=\"faqItem7\" class=\"accordion-collapse collapse \" data-bs-parent=\"#weddingFAQ\">\n                        <div class=\"accordion-body\"><p>Tell us what matters most to you: decoration, food, theme, photography, or venue. This helps us put your budget where it counts.</p></div>\n                    </div>\n                </div>\n"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<h5 class=\"text-primary fs-18\">What This Consultation Covers</h5>",
+  "after": "<h5 class=\"text-primary fs-18\">Proposal Covered in This Session</h5>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p class=\"text-justify\"><p>Wedding planning can get overwhelming very quickly. You might not know where to start, or you may already have a few ideas and just need someone to tell you if you&rsquo;re on the right track. This consultation is designed to give you that clarity.</p>",
+  "after": "<p class=\"text-justify\"><p>We understand that planning a wedding feels like a lot; sometimes you know what to do and sometimes not. This is where a <strong>destination wedding planner</strong> comes into view to assist you and give you clarity in this session.</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<h5 class=\"text-primary fs-18\">Wedding Vision Clarity</h5>",
+  "after": "<h5 class=\"text-primary fs-18\">Find Your Wedding Style</h5>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p class=\"text-justify\"><p>Receive expert guidance from a senior wedding consultant with over ten years of experience in luxury and destination weddings. We walk you through destination options and venue types, from palaces to luxury hotels and resorts.</p>",
+  "after": "<p class=\"text-justify\"><p>Talk with our wedding professionals who have years of experience assisting clients in luxury and destination celebrations. Our experts help you with your destination and venues.</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<h5 class=\"text-primary fs-18\">Budget Support</h5>",
+  "after": "<h5 class=\"text-primary fs-18\">Budget Estimation</h5>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p class=\"text-justify\"><p>Understand what your wedding will realistically cost. We break down your budget, align it with expectations, and leverage Viraaya Weddings' negotiated pricing to plan your celebration with confidence.</p>",
+  "after": "<p class=\"text-justify\"><p>It is essential to understand the total budget estimate for your wedding. Viraaya Weddings breaks down your budget, matches it with your priorities, and helps you plan with confidence.</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<h5 class=\"text-primary fs-18\">Planning Your Recce Visit</h5>",
+  "after": "<h5 class=\"text-primary fs-18\">Get Ready for Your Venue Visits</h5>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p class=\"text-justify\"><p>Know exactly how to approach your venue visits. We guide you on what to look for, which questions to ask and how to evaluate options so you can make confident decisions.</p>",
+  "after": "<p class=\"text-justify\"><p>Make sure you visit the wedding sites prepared. We will help you with what you need to ask for, what to look for, and how to compare your options.</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "How This Consultation Makes a <span class=\"fw-600 text-primary\">Difference</span>",
+  "after": "Why This Consultation Is <span class=\"fw-600 text-primary\">Worth It</span>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p>There’s no shortage of planners, venues and people willing to give advice. But that’s also the problem. Too many opinions, too much conflicting information and no clear direction. At Viraaya Weddings, we simplify all of that.</p>",
+  "after": "<p>Thousands of wedding consultants are ready to give advice, but the real question is which ones provide the right information. Viraaya Weddings helps you with all of that, without any hassle.</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<h5 class=\"text-primary fs-18\">Cut Out the Middle Man</h5>",
+  "after": "<h5 class=\"text-primary fs-18\">Know Your Numbers Before You Commit</h5>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p><p>Getting clear answers shouldn’t take this much effort. You’re switching between venue teams, planners, online directories, and endless recommendations just to piece things together. Friends and family share contacts, but most of them lead you through multiple layers before you reach someone who can actually make decisions.<br><br>With Viraaya Weddings, you skip all of that. We connect you directly with hotel decision-makers, not intermediaries, and give you access to a trusted vendor pool.</p></p>",
+  "after": "<p><p>A beautiful wedding should never come with financial uncertainty, yet venue quotations, vendor estimates, and changing requirements can make it difficult to understand your actual estimated cost.</p><p>With Viraaya Weddings’ expert guidance and power to negotiate, we help you get a realistic wedding rate that matches your budget. It gives you clarity before you make a final decision.</p></p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<h5 class=\"text-primary fs-18\">Access Transparent Pricing</h5>",
+  "after": "<h5 class=\"text-primary fs-18\">Expert Guidance</h5>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p><p>Every single source will claim to give you a final price. Wedding planners, venue teams, specialised vendors, everyone says their number is the one to go with. But because no one is fully upfront, your budget never really feels finalised.<br><br>We understand how frustrating that can be. Your budget is one of the most important parts of this process. In this consultation, our expert gives you a clear closing budget based on your vision, backed by negotiated pricing through direct relationships with hospitality partners, so you&rsquo;re working with numbers you can actually trust.</p></p>",
+  "after": "<p><p>As a <strong>destination wedding planner</strong>, we provide expert guidance to our clients, as we understand every wedding involves countless decisions, and it’s not easy to take them by yourself. Our wedding planners assist you, from choosing the right venue to evaluating your priorities.</p><p>Our team brings years of experience and knowledge that help you plan your wedding journey. We assist you in choosing the right venue, location, destination, decor, and theme.</p></p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<h5 class=\"text-primary fs-18\">Secure Expert Support</h5>",
+  "after": "<h5 class=\"text-primary fs-18\">Budget and Transparency</h5>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p><p>This is a big day, and it comes with some big decisions. You want it to be perfect, magical, everything you’ve imagined, but you also worry about getting carried away or missing something important.<br><br>Our expert gives you an objective, experienced perspective from within the industry. You tell us what you like, what you don’t and what you&rsquo;re already set on, and we help you understand if you&rsquo;re making the right choices, both financially and for your guests.</p></p>",
+  "after": "<p><p>While choosing the right venue, destination, and wedding planner, you must double-check the budget before finalising it. At Viraaya Weddings, we provide the best budget for your wedding and do not hide any charges. We help you understand wedding costs, vendor charges, inclusions, and any other additional costs.</p><p>With the right guidance and a structured budget breakdown, you will know exactly where you are investing and whether it’s right for you.</p></p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "How This Wedding Consultation <span class=\"fw-600 text-primary\">Works</span>",
+  "after": "How Your Wedding Consultation <span class=\"fw-600 text-primary\">Works</span>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "font-family01\">Select Your Slot</h4>",
+  "after": "font-family01\">Book Your Slot</h4>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p>Share your details through the form and our team will connect with you to schedule the consultation.</p>",
+  "after": "<p>Share your details through the form and choose the date and time that suits you. This helps our experts prepare before calling you.</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "font-family01\">Receive Confirmation</h4>",
+  "after": "font-family01\">Talk to an Expert</h4>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p>Our team confirms your booking and connects you with a senior wedding consultant best suited to your requirements.</p>",
+  "after": "<p>Have a one-to-one conversation with a senior wedding consultant for a proper discussion.</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "font-family01\">Attend Your Consultation</h4>",
+  "after": "font-family01\">Leave With a Clear Plan</h4>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p>Join a one-hour session with your consultant where you get clarity on your vision, budget and next steps.</p>",
+  "after": "<p>Once you discuss everything, including venues, location, and budget, you will receive a clear plan for your dream wedding.</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "Is This Consultation Right for <span class=\"fw-600 text-primary\">You?</span>",
+  "after": "Viraaya Weddings, <span class=\"fw-600 text-primary\">Experts on Board</span>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p>This consultation works as your starting point, your sounding board, and your reassurance, all in one. If any of these situations feel familiar, we promise that you’ll get real value out of this conversation.</p>",
+  "after": "<p>Whether you’re just beginning or already have something planned out, you still need the right guidance, and this is where Viraaya Weddings can make all the difference.</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "> You Don’t Know Where to Start\n",
+  "after": "> You Have a Vision but No Roadmap\n"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p><p>You know you want a destination wedding, but everything after that feels unclear. Which city makes sense, how do you shortlist venues, when do you start booking vendors and what actually matters first? It’s easy to feel stuck before you even begin. In this consultation, our expert helps you break things down into simple, clear steps so you&rsquo;re not stumbling your way through the process.</p></p>",
+  "after": "<p><p>You already have an idea of what kind of wedding you want, but you don’t have the right roadmap or a wedding planner who can assist you in planning your dream wedding. Viraaya Weddings is a <strong>luxury wedding planner</strong> that assists clients throughout the process. We help you with venues, destination, decor, budget, and logistics. There’s a lot to figure out, and Viraaya Weddings is here to help you!</p></p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "> You’re Confused Between What to Pick\n",
+  "after": "> Many Choices but Not Enough Clarity\n"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p><p>You’ve done your research and shortlisted a few venues or destinations, but now everything looks equally good. The more you read, the more confusing it gets, and most information online feels either exaggerated or incomplete. Instead of going in circles, our expert helps you compare your options properly based on your priorities, so you can make a decision that feels right from the start.</p></p>",
+  "after": "<p><p>You have many choices, but you are confused about which one is right for you. You have explored destinations, spoken to venues, and gathered recommendations, but it still feels harder than ever to choose. Viraaya Weddings helps you look beyond your expectations, compare the options, and plan your budget and other practical requirements, making it easier for you to find the right fit.</p></p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "> You’re Tired of Uncertain Budgets\n",
+  "after": "> Budgeting Needs More Than Estimation\n"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p><p>Every time you ask for a quote, the numbers change. Different planners, different vendors, different estimates, and none of it feels reliable. It becomes difficult to understand what you should actually expect to spend. In this consultation, our expert gives you a clear, realistic budget based on your vision, backed by direct hospitality partnerships. That means you get access to negotiated pricing and a more accurate final closing budget, not just rough estimates.</p></p>",
+  "after": "<p><p>You have received many quotations, but the numbers don’t seem to match your budget. As a <strong>destination wedding planner</strong>, we help you estimate the right budget, maintain transparency, make sure no charges are hidden, and assist you in choosing the right venue through our hospitality partnerships.</p></p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "> You Need Some Reassurance\n",
+  "after": "> You Need a Second Opinion Before You Decide\n"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p><p>You might already have a strong vision and know exactly what you want. But when it comes to making final decisions, there’s some hesitation. What if there’s a better option or something you’ve missed? That’s where this consultation helps. Our industry expert reviews your plan, validates your choices, and gives you the confidence that everything you&rsquo;re deciding is aligned with how destination weddings actually work.</p></p>",
+  "after": "<p><p>You have shortlisted everything, including the wedding destination and vendors, and mapped out your wedding celebrations. However, you still want final confirmation from a <strong>luxury wedding planner</strong>. Viraaya Weddings gives you the right perspective on your existing plans. We help evaluate your venues, destinations, vendors, budget, and catering services, so you can enjoy your dream wedding.</p></p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "How to Prepare for This <span class=\"fw-600 text-primary\">Call</span>",
+  "after": "Make the Most of Your <span class=\"fw-600 text-primary\">Consultation</span>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p>This is a focused, one-hour session with our expert. Coming in with a few key details helps us make this conversation far more useful for you. To help us help you, here are a few things we recommend you think of:</p>",
+  "after": "<p>The right preparation goes a long way. This consultation session is with a senior wedding planner who gives you clarity, direction, and expert insights tailored to your wedding plans. Here are a few things we recommend:</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": ">Stop feeling unsure or confused about your <span class=\"fw-600 text-primary\">wedding.</span></h2>",
+  "after": ">Your Dream Wedding Starts With <span class=\"fw-600 text-primary\">the Right Guidance!</span></h2>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "<p>We can help you work things out.</p>",
+  "after": "<p>Let our experts simplify the decision.</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "data-open-consultation-form>Let&#039;s Plan This Together</a>",
+  "after": "data-open-consultation-form>Let&#039;s Begin the Journey</a>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "alt=\"Iconic Luxury Venues\" decoding",
+  "after": "alt=\"Signature Luxury Venues\" decoding"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "fw-400\">Iconic Luxury Venues</h5><p class=\"font-family03\">Five-star wedding resorts, palace hotels and heritage estates</p>",
+  "after": "fw-400\">Signature Luxury Venues</h5><p class=\"font-family03\">We handpick five-star wedding resorts, palaces, hotels, and heritage estates for you!</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "alt=\"Indian Destination Portfolio\" decoding",
+  "after": "alt=\"India’s Finest Destinations\" decoding"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "fw-400\">Indian Destination Portfolio</h5><p class=\"font-family03\">30+ curated Indian wedding locations suited for all types of weddings</p>",
+  "after": "fw-400\">India’s Finest Destinations</h5><p class=\"font-family03\">30+ curated wedding locations across India, each suited for different types of weddings and venues.</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "alt=\"Vendor-Friendly Infrastructure\" decoding",
+  "after": "alt=\"Built for Your Vision\" decoding"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "fw-400\">Vendor-Friendly Infrastructure</h5><p class=\"font-family03\">Venues designed to support your décor vision with stage setups, entertainment rigs and more</p>",
+  "after": "fw-400\">Built for Your Vision</h5><p class=\"font-family03\">As a <strong>luxury wedding planner</strong>, we equip venues with stage setups, custom decor, and entertainment rigs built as per your vision.</p>"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "alt=\"On-Site Hospitality Expertise\" decoding",
+  "after": "alt=\"Hospitality Expertise\" decoding"
+ },
+ {
+  "path": "/wedding-consultation",
+  "before": "fw-400\">On-Site Hospitality Expertise</h5><p class=\"font-family03\">Experienced hotel teams trained in managing destination weddings with operational support</p>",
+  "after": "fw-400\">Hospitality Expertise</h5><p class=\"font-family03\">We have a professional team with experience in managing destination weddings with on-ground support.</p>"
+ },
+ {
+  "path": "/privacy-policy",
+  "before": "<p>Your privacy is very important to us. This Privacy Policy document outlines the types of information that are collected and recorded by our website and how we use it.</p><p>By accessing or using our website, you agree to the collection and use of information in accordance with this policy.</p><p><strong>Information We Collect</strong></p><p>We may collect personal information such as your name, email address, phone number, wedding date, event preferences, and other details when you fill out enquiry forms, subscribe to newsletters, or contact us directly.</p><p>We may also collect non-personal information including browser type, device information, IP address, pages visited, and time spent on the website for analytical purposes.</p><p><strong>How We Use Your Information</strong></p><ul><li>To respond to your enquiries and provide requested services</li><li>To improve our website, services, and user experience</li><li>To communicate important updates, offers, or event-related information</li><li>To maintain internal records and analytics</li></ul><p><strong>Cookies &amp; Tracking Technologies</strong></p><p>Our website uses cookies and similar tracking technologies to enhance browsing experience, analyze traffic, and understand user behavior.</p><p>You can choose to disable cookies through your browser settings; however, this may affect certain website features.</p><p><strong>Data Security</strong></p><p>We take appropriate security measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction.</p><p><strong>Third-Party Services</strong></p><p>We may use trusted third-party services for analytics or communication purposes. These third parties are obligated to maintain confidentiality and are not permitted to use your data for other purposes.</p><p><strong>Children’s Information</strong></p><p>Our website does not knowingly collect any Personal Identifiable Information from children under the age of 13.</p><p><strong>Policy Updates</strong></p><p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with immediate effect.</p><p><strong>Contact Information</strong></p><p>If you have any questions regarding this Privacy Policy, you may contact us through the information provided on our website.</p>",
+  "after": "<p><em>Last updated: 1 December 2026</em></p><p>Viraaya Weddings respects your privacy. This Privacy Policy explains how we collect, use, store, and protect your personal information when you visit our website. By accessing or using our website and sharing your details with us, you agree to the practices described here.</p><h5>1. Information We Collect</h5><p>When you use our website, we collect the information you give us:</p><ul><li>Name, email address, phone number, and city</li><li>Wedding details, such as preferred destinations, guest count, and budget estimate</li><li>Information shared during consultations, calls, WhatsApp chats, or email</li><li>Payment-related details when you book paid consultation services</li></ul><h5>2. Information Collected Automatically</h5><ul><li>IP address, browser type, device type, and operating system</li><li>Pages visited, time spent, and referring website</li><li>Cookies and similar technologies</li></ul><h5>3. How We Use Your Information</h5><p>We collect your information to:</p><ul><li>Schedule and conduct your consultation</li><li>Understand your wedding requirements and suggest suitable venues, destinations, and vendors</li><li>Prepare a budget, negotiate pricing, and share the right cost estimation</li><li>Respond to your enquiries and provide customer support</li><li>Send updates and offers; you can opt out at any time</li><li>Improve our website, services, and marketing</li><li>Comply with legal and regulatory obligations</li></ul><h5>4. Sharing of Information</h5><p>We only share your information with:</p><ul><li>Hotels and venue partners, to check availability and coordinate your enquiry and booking</li><li>Trusted vendors, such as decor, photography, and entertainment teams, where needed for the event</li><li>Service providers, such as payment gateways, email and messaging platforms, and analytics providers, who process data on our behalf</li><li>Authorities, where required by law or to protect our legal rights</li></ul><p>We share only the information needed for the purpose, and we expect all our partners to handle it confidentially.</p><h5>5. Data Storage and Security</h5><p>We use technical and organisational measures to protect your information from unauthorised access, loss, or misuse. However, no method of transmission over the internet is completely safe, and we cannot guarantee absolute security. We keep your information for as long as needed for the purposes described above or as required by law.</p><h5>6. Cookies &amp; Tracking</h5><p>Our website uses cookies and similar tools to remember your preferences, understand how visitors use the site, and measure the performance of our ads. You can disable cookies from your browser settings; however, some features may not work properly if you do.</p><h5>7. Third-Party Services</h5><p>Our website may contain links to third-party websites, such as hotels, palaces, vendors, and social media pages. We are not responsible for the privacy practices or content of those sites. Please review their policies before sharing your details.</p><h5>8. Your Rights &amp; Choices</h5><p>You have the right to ask about the wedding planning data we hold about you. You can:</p><ul><li>Request access to the personal information we hold about you</li><li>Ask us to correct or update inaccurate information</li><li>Request deletion of your information, subject to legal requirements</li><li>Withdraw your consent to processing or marketing communication at any time</li><li>Raise a grievance regarding the handling of your data</li></ul><h5>9. Children’s Policy</h5><p>Our website is meant for adult wedding planning. We do not knowingly collect personal information from anyone under 18. If you think a minor has shared information with us, please contact us and we will remove it.</p><h5>10. Changes to This Policy</h5><p>We may update this policy from time to time. Changes will be posted on this page with a revised “Last updated” date. Continued use of our services after changes means you agree to the updated policy.</p><h5>Contact Us</h5><p>For queries, requests, or grievances about this Privacy Policy, please contact:</p><p><strong>Grievance Officer, Viraaya Weddings</strong><br>Email: <a href=\"mailto:support@viraayaweddings.com\">support@viraayaweddings.com</a><br>Phone: <a href=\"tel:+918130222141\">+91 81302 22141</a><br>Address: Chattarpur Mandir Rd, Ansal Villas, Satbari, New Delhi, Delhi - 110074</p>"
+ },
+ {
+  "path": "/terms-of-use",
+  "before": "<p>These Terms of Use govern your access to and use of our website. By accessing this website, you accept these terms in full.</p><p><strong>Use of Website</strong></p><p>The content provided on this website is for informational and inspirational purposes only. We reserve the right to modify, suspend, or discontinue any part of the website without prior notice.</p><p><strong>Intellectual Property Rights</strong></p><p>All content, including images, graphics, text, logos, videos, and design elements, is the intellectual property of our brand and protected by copyright laws.</p><p>You may not reproduce, distribute, or use any material without prior written consent.</p><p><strong>User Conduct</strong></p><ul><li>You agree not to misuse the website or attempt to disrupt its functionality</li><li>You must not submit false or misleading information</li><li>You may not use the website for any unlawful activity</li></ul><p><strong>Third-Party Links</strong></p><p>Our website may contain links to external websites. We are not responsible for the content or privacy practices of those websites.</p><p><strong>Limitation of Liability</strong></p><p>We shall not be liable for any loss or damage arising from your use of the website, including but not limited to indirect or consequential loss.</p><p><strong>Termination</strong></p><p>We reserve the right to restrict or terminate access to our website if any terms are violated.</p><p><strong>Changes to Terms</strong></p><p>These terms may be revised at any time. Continued use of the website signifies acceptance of the updated terms.</p>",
+  "after": "<p><em>Effective date: 1 December 2026</em></p><p>These Terms of Use set out the rules for using the Viraaya Weddings website and services. Please read them carefully before booking your consultation or sharing any details.</p><h5>1. Acceptance of Terms</h5><p>Welcome to Viraaya Weddings! By accessing or using our website, booking a consultation, or using any of our services, you agree to these Terms of Use and our <a href=\"/privacy-policy\">Privacy Policy</a>. If you don’t agree with these terms, please do not use our website or services.</p><h5>2. About Our Services</h5><p>Viraaya Weddings is a luxury wedding planner that provides wedding planning and advisory services to clients, including consultation, destination and guest count guidance, venue guidance, budget planning, and access to hotel and venue partners.</p><h5>3. Eligibility</h5><p>You must be at least 18 years old to enter into a contract for our services. By using our website, you confirm that you meet this requirement.</p><h5>4. Consultation Bookings</h5><ul><li><strong>Bookings:</strong> A consultation is confirmed only after you complete the booking process and, where applicable, the payment.</li><li><strong>Accurate information:</strong> You agree to provide correct and precise information, such as preferred destination, guest count, and budget.</li><li><strong>Rescheduling:</strong> If you wish to reschedule, please inform us at least 48 hours before your session and we will reschedule your booking without any issues.</li><li><strong>No-shows:</strong> If you miss your session without notice, we may consider it completed.</li></ul><h5>5. Fees and Payments</h5><ul><li>The consultation fee, if any, is shown at the time of booking, inclusive or exclusive of applicable taxes as stated.</li><li>Payments are processed securely through our payment partner, and we do not store your card details.</li><li>Fees are non-refundable except as set out in our <a href=\"/cancellation-policy\">Cancellation Policy</a> and <a href=\"/refund-policy\">Refund Policy</a>.</li></ul><h5>6. Budget, Pricing, and Availability</h5><p>Budget estimates shared in the consultation are based on the information you provide and the rates available at that time. Prices, availability, and terms set by hotels, venues, and vendors may change until the booking is confirmed.</p><h5>7. Third-Party Venues and Vendors</h5><p>We connect you with hotels, venues, and vendors, but we don’t own or control them. We always aim to work with trusted partners, but we are not responsible for the services, conduct, or performance of third parties. Their own terms and conditions apply to your dealings with them.</p><h5>8. Your Responsibilities</h5><p>You agree:</p><ul><li>To use the website only for lawful purposes</li><li>Not to misuse, copy, or interfere with the website</li><li>Not to submit false, misleading, or harmful information</li><li>Not to use our content, contacts, or pricing information for competing purposes</li></ul><h5>9. Intellectual Property</h5><p>All content on our website, such as images, logos, designs, text, and graphics, belongs to Viraaya Weddings and is protected by intellectual property laws. You may not use any of our content without our permission.</p><h5>10. Limitation of Liability</h5><p>Viraaya Weddings will not be liable for any indirect, incidental, or consequential losses arising from your use of our website or services.</p><h5>11. Third-Party Links</h5><p>Our website links to third-party sites. We do not control or endorse them and are not responsible for their content or practices.</p><h5>12. Changes to These Terms</h5><p>We may update these terms from time to time. The revised version will be posted on this page with a new “Last updated” date. Continued use of our services or website means you accept the changes.</p><h5>Contact Us</h5><p>For queries about these terms, please contact:</p><p><strong>Grievance Officer, Viraaya Weddings</strong><br>Email: <a href=\"mailto:support@viraayaweddings.com\">support@viraayaweddings.com</a><br>Phone: <a href=\"tel:+918130222141\">+91 81302 22141</a><br>Address: Chattarpur Mandir Rd, Ansal Villas, Satbari, New Delhi, Delhi - 110074</p>"
+ }
+]

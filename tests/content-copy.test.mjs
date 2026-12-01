@@ -1,0 +1,72 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { readFileSync } from "node:fs";
+import { COPY_PATHS, rulesFor, transform } from "../scripts/lib/content-copy-transform.mjs";
+import { PAGE_TEMPLATES } from "../worker/db/page-templates.generated.ts";
+
+/**
+ * The December 2026 copy reaches the stored pages through rules run on every
+ * deploy. These guard what makes that safe: the files already carry the new
+ * copy, a second run changes nothing, and a row someone edited is reported
+ * rather than overwritten.
+ */
+
+const rules = JSON.parse(readFileSync("scripts/lib/content-copy-rules.json", "utf8"));
+
+function fileFor(path) {
+  return `site-public${path === "/" ? "" : path}/index.html`;
+}
+
+test("the files and the home shell already carry every rule's new text", () => {
+  const sources = [...COPY_PATHS].map((path) => [path, readFileSync(fileFor(path), "utf8")]);
+  sources.push(["/", PAGE_TEMPLATES.find((template) => template.key === "home").html]);
+  for (const [path, html] of sources) {
+    const result = transform(html, path);
+    assert.equal(result.changed, false, `${path} still has old copy`);
+    assert.deepEqual(result.skipped, [], `${path} is missing new copy`);
+  }
+});
+
+test("no rule's old text appears in any rule's new text for the same page", () => {
+  const loops = rules.filter((rule) =>
+    rulesFor(rule.path).some((other) => other.after.includes(rule.before)),
+  );
+  assert.deepEqual(loops, []);
+});
+
+test("a rule rewrites its old text once and is a no-op afterwards", () => {
+  const rule = rules.find((r) => r.path === "/about-us");
+  const html = `<main>\n${rule.before}\n</main>`;
+  const once = transform(html, "/about-us");
+  assert.equal(once.changed, true);
+  assert.ok(once.html.includes(rule.after));
+  const twice = transform(once.html, "/about-us");
+  assert.equal(twice.changed, false);
+});
+
+test("a CRLF row is rewritten and keeps its line endings", () => {
+  const rule = rules.find((r) => r.before.includes("\n"));
+  const crlf = (text) => text.replace(/\n/g, "\r\n");
+  const html = `<main>\r\n${crlf(rule.before)}\r\n</main>`;
+  const result = transform(html, rule.path);
+  assert.ok(result.html.includes(crlf(rule.after)));
+  assert.ok(!/[^\r]\n/.test(result.html));
+});
+
+test("an edited row is left alone and reported, and other paths are untouched", () => {
+  const rule = rules.find((r) => r.path === "/terms-of-use");
+  const edited = "<p>Terms an admin rewrote in the panel.</p>";
+  const result = transform(edited, "/terms-of-use");
+  assert.equal(result.changed, false);
+  assert.equal(result.skipped.length, 1);
+  assert.equal(transform(rule.before, "/faqs").changed, false);
+});
+
+test("the new policy pages exist and link each other", () => {
+  for (const [path, title] of [["/cancellation-policy", "Cancellation Policy"], ["/refund-policy", "Refund Policy"]]) {
+    const html = readFileSync(fileFor(path), "utf8");
+    assert.match(html, new RegExp(`<title>${title} - Viraaya Weddings</title>`));
+    assert.match(html, new RegExp(`<link rel="canonical" href="${path}">`));
+    assert.match(html, /support@viraayaweddings\.com/);
+  }
+});

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-09-03T16:31:32.585Z",
-  "gitCommit": "0e737cee922949f46a50a905f03341713b6e2d1a",
-  "gitCommitShort": "0e737cee",
+  "generatedAt": "2026-12-01T17:36:13.307Z",
+  "gitCommit": "428b4347c89a403bce1fa0f21ab94455db5d689b",
+  "gitCommitShort": "428b4347",
   "projectVersion": "0.1.0",
   "counts": {
     "routes": 57,
@@ -10,15 +10,15 @@
     "workerEndpoints": 30,
     "adminComponents": 21,
     "adminFiles": 90,
-    "staticSiteRoutes": 292,
+    "staticSiteRoutes": 294,
     "publicJsFiles": 8,
     "pageTypePatterns": 9,
     "publicForms": 7,
-    "workerSiteFiles": 39,
-    "workerFiles": 78,
+    "workerSiteFiles": 40,
+    "workerFiles": 79,
     "dbColumns": 207,
     "auditActions": 74,
-    "workerExports": 317,
+    "workerExports": 319,
     "npmScripts": 32,
     "envVars": 19,
     "enums": 5
@@ -929,6 +929,10 @@
     {
       "file": "site-public/blogs/when-to-book-a-wedding-venue/index.html",
       "route": "/blogs/when-to-book-a-wedding-venue/"
+    },
+    {
+      "file": "site-public/cancellation-policy/index.html",
+      "route": "/cancellation-policy/"
     },
     {
       "file": "site-public/check-hotel-availability/index.html",
@@ -1983,6 +1987,10 @@
       "route": "/real-weddings/rohan-aanya/"
     },
     {
+      "file": "site-public/refund-policy/index.html",
+      "route": "/refund-policy/"
+    },
+    {
       "file": "site-public/terms-of-use/index.html",
       "route": "/terms-of-use/"
     },
@@ -2136,6 +2144,7 @@
     "worker/site/public-routes.ts",
     "worker/site/render-page.ts",
     "worker/site/resolve-page.ts",
+    "worker/site/seo-hold.ts",
     "worker/site/serve-static.ts",
     "worker/site/settings.ts",
     "worker/site/sitemap.ts",
@@ -2215,6 +2224,7 @@
     "worker/site/public-routes.ts",
     "worker/site/render-page.ts",
     "worker/site/resolve-page.ts",
+    "worker/site/seo-hold.ts",
     "worker/site/serve-static.ts",
     "worker/site/settings.ts",
     "worker/site/sitemap.ts",
@@ -3764,6 +3774,10 @@
       "name": "hashPassword"
     },
     {
+      "file": "worker/site/seo-hold.ts",
+      "name": "HELD_BACK_PATHS"
+    },
+    {
       "file": "worker/site/hero.ts",
       "name": "heroImageUrl"
     },
@@ -3870,6 +3884,10 @@
     {
       "file": "worker/site/render-page.ts",
       "name": "isDatabaseOwnedPath"
+    },
+    {
+      "file": "worker/site/seo-hold.ts",
+      "name": "isHeldBack"
     },
     {
       "file": "worker/site/inject.ts",

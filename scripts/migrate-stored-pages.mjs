@@ -34,6 +34,11 @@ import {
   transform as packagesTransform,
 } from "./lib/unpublish-packages-transform.mjs";
 import { BRAND_MARKER, transform as brandTransform } from "./lib/brand-markup-transform.mjs";
+import {
+  COPY_PATHS,
+  TEMPLATE_PATHS,
+  transform as copyTransform,
+} from "./lib/content-copy-transform.mjs";
 
 const apply = process.argv.includes("--apply");
 const ifConfigured = process.argv.includes("--if-configured");
@@ -76,17 +81,33 @@ const PASSES = [
   // The brand standard's markup changes: inline colours, the popup's fonts and
   // the old Google Fonts link. Line rules, so an edited line is left alone.
   { name: "brand", marker: BRAND_MARKER, run: (html) => brandTransform(html) },
+  // The December 2026 copy from the client's content document. Scoped by
+  // path, and a row edited in the panel since is reported and left alone.
+  {
+    name: "copy",
+    marker: /(?!)/,
+    run: (html, _path, copyPath) => copyTransform(html, copyPath),
+    always: (_path, copyPath) => COPY_PATHS.has(copyPath),
+  },
 ];
 
-function convert(html, where, path) {
+/**
+ * `copyPath` is the page path a row renders, which for a shell is not its
+ * key: the home shell is "/". It is only what the copy pass reads; the other
+ * passes go on seeing "" for every shell, as before.
+ */
+function convert(html, where, path, copyPath = path) {
   let current = html;
 
   for (const pass of PASSES) {
-    if (!pass.marker.test(current) && !(pass.always && pass.always(path))) continue;
-    const result = pass.run(current, path);
+    if (!pass.marker.test(current) && !(pass.always && pass.always(path, copyPath))) continue;
+    const result = pass.run(current, path, copyPath);
     for (const problem of result.problems) {
       console.error(`  ! ${where} (${pass.name}): ${problem}`);
       failures += 1;
+    }
+    for (const rule of result.skipped ?? []) {
+      console.warn(`  ~ ${where} (${pass.name}): edited since, left as is: ${JSON.stringify(rule.before.slice(0, 70))}`);
     }
     if (result.changed) current = result.html;
   }
@@ -98,7 +119,7 @@ try {
   for (const row of await sql`select key, html from page_templates`) {
     // A shell is never one of the unpublished pages -- those are whole pages in
     // static_pages -- so it only ever loses its menu and footer links.
-    const next = convert(row.html, `page_templates/${row.key}`, "");
+    const next = convert(row.html, `page_templates/${row.key}`, "", TEMPLATE_PATHS[row.key] ?? "");
     if (next) updates.page_templates.push({ id: row.key, html: next });
   }
 

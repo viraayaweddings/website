@@ -47,6 +47,8 @@ Complete URL inventory for the customer-facing site.
 | `/appointment/payment-failed/` | `appointment/payment-failed/index.html` | Failure page | Public | Static |
 | `/privacy-policy/` | `privacy-policy/index.html` | Legal | Public | Static |
 | `/terms-of-use/` | `terms-of-use/index.html` | Legal | Public | Static |
+| `/cancellation-policy/` | `cancellation-policy/index.html` | Legal | Public | Static |
+| `/refund-policy/` | `refund-policy/index.html` | Legal | Public | Static |
 | `/cookie-preference-policy/` | `cookie-preference-policy/index.html` | Legal | Public | Static |
 
 ### Stub / Legacy GET Targets (not user-facing forms)

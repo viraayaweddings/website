@@ -1,7 +1,7 @@
 {
-  "validatedAt": "2026-09-03T16:31:32.781Z",
-  "gitCommit": "0e737cee922949f46a50a905f03341713b6e2d1a",
-  "gitCommitShort": "0e737cee",
+  "validatedAt": "2026-12-01T17:36:13.518Z",
+  "gitCommit": "428b4347c89a403bce1fa0f21ab94455db5d689b",
+  "gitCommitShort": "428b4347",
   "status": "PASS",
   "inventoryCounts": {
     "routes": 57,
@@ -10,15 +10,15 @@
     "workerEndpoints": 30,
     "adminComponents": 21,
     "adminFiles": 90,
-    "staticSiteRoutes": 292,
+    "staticSiteRoutes": 294,
     "publicJsFiles": 8,
     "pageTypePatterns": 9,
     "publicForms": 7,
-    "workerSiteFiles": 39,
-    "workerFiles": 78,
+    "workerSiteFiles": 40,
+    "workerFiles": 79,
     "dbColumns": 207,
     "auditActions": 74,
-    "workerExports": 317,
+    "workerExports": 319,
     "npmScripts": 32,
     "envVars": 19,
     "enums": 5
@@ -26,7 +26,7 @@
   "issueCount": 0,
   "warningCount": 5,
   "coverage": {
-    "workerExports": "66/317 exported symbols named in the docs"
+    "workerExports": "66/319 exported symbols named in the docs"
   },
   "issues": [],
   "warnings": [
