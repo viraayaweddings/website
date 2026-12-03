@@ -793,5 +793,10 @@
   "path": "/terms-of-use",
   "before": "<meta name=\"twitter:title\" content=\"Viraaya Weddings\">",
   "after": "<meta name=\"twitter:title\" content=\"Terms of Use - Viraaya Weddings\">"
+ },
+ {
+  "path": "/about-us",
+  "before": "We have over three years of experience and have managed 250+ destination weddings.",
+  "after": "We have over ten years of experience and have managed 250+ destination weddings."
  }
 ]
