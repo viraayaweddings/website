@@ -479,8 +479,10 @@ $('button[data-bs-toggle="tab"]').on('shown.bs.tab', function (e) {
   =    3. Deal Season Slider      =
   =================================*/
 
+  // Four partner brands, shown twice. Slick only scrolls while there are more
+  // slides than it shows, so each step of this ladder stays under eight.
   initSlick($('.check-hotal-aval-slider'), {
-    slidesToShow: 9,
+    slidesToShow: 4,
     slidesToScroll: 1,
     dots: true,
     arrows: true,
@@ -492,16 +494,16 @@ $('button[data-bs-toggle="tab"]').on('shown.bs.tab', function (e) {
     nextArrow: "<button type='button' class='next custom-arrow' aria-label='Next slide'><i class='fa-light fa-angle-right'></i></button>",
     responsive: [
     {
-      breakpoint: 1200, // mobile
+      breakpoint: 1200, // tablet
       settings: {
-        slidesToShow: 6,
+        slidesToShow: 3,
         dots: true
       }
     },
     {
       breakpoint: 992, // mobile
       settings: {
-        slidesToShow: 3,
+        slidesToShow: 2,
         dots: true
       }
     }
