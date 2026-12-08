@@ -810,6 +810,8 @@ ul#hotelTabs li button:hover {background: var(--brand-ivory);color: var(--brand-
 .partners-wrapper .widget .queries h5 {margin-top: 6px;letter-spacing: 0.02em;}
 .partners-wrapper .widget .queries {margin-right: 33px;display: flex;flex-direction: column;justify-content: center;}
 .partners-wrapper .widget .partners-logos {margin-bottom: 70px;}
+.partner-logos-row {display: flex;flex-wrap: wrap;align-items: center;justify-content: center;}
+.partner-logos-row .item img {width: 100px;height: auto;}
 .partners-wrapper .widget .btn {width: 229px;height: 64px;padding: 25px 0px;}
 .partners-wrapper .img-widget {text-align: right;}
 .luxury-feedback {background: linear-gradient(180deg, var(--brand-ivory), var(--brand-sand));padding: 30px 0px;}
@@ -1823,7 +1825,6 @@ html, body {margin-top: 36px;}
 .check-hotal-ava-widget .widget , .check-hotal-aval-wrapper .form-widget{padding: 30px 20px}
 .why-us-section .Co-Tr-img{ background-repeat: no-repeat;background-position: top center !important; background-size: cover;width: 100%;position: relative;top: auto !important;bottom: auto !important;right: auto !important;display: block;height: 65vh;margin-bottom: 10px;}
 .check-hotal-ava-widget::after{ display:none}
-.check-hotal-aval-slider .slick-slide img {width: 75px;margin: 0 auto}
 .stat-content h3 {font-size: 1.1rem;}
 .listing-wrapper .search-box {width: 100%;}
 .city-select-wrapper {min-width: auto;}
@@ -2090,9 +2091,6 @@ ul#hotelTabs .nav-link.active {
         margin-left: 0 !important;
         margin-right: 0 !important;
     }
-    .check-hotal-aval-slider,
-    .check-hotal-aval-slider .slick-list,
-    .check-hotal-aval-slider .owl-stage-outer,
     .banner-bottom-list,
     .banner-bottom-list .container,
     .banner-bottom-list .stats-slider,

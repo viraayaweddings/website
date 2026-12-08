@@ -70,6 +70,7 @@ test("no rule drops or adds a container element, except the two repairs", () => 
     (r) =>
       !/polic|terms/.test(r.path) &&
       !r.before.includes("faqItem9") &&
+      !r.before.includes("check-hotal-aval-slider") &&
       r.after !== "" &&
       blocks(r.before) !== blocks(r.after),
   );
@@ -79,11 +80,25 @@ test("no rule drops or adds a container element, except the two repairs", () => 
   for (const repair of changed) assert.ok(rules.some((r) => r !== repair && r.after === repair.after));
 });
 
-test("the only rule that deletes markup is the repeated partner logo", () => {
+test("the partner logos become a static row of four, each brand once", () => {
+  const rule = rules.find((r) => r.before.includes("check-hotal-aval-slider"));
+  const logos = (s) => (s.match(/legacy\/[a-f0-9]{16}\.png/g) ?? []);
+  assert.equal(logos(rule.before).length, 8);
+  assert.deepEqual(logos(rule.after).length, 4);
+  assert.equal(new Set(logos(rule.after)).size, 4);
+  // nothing is left for a carousel to attach to
+  assert.doesNotMatch(rule.after, /slider|slick|owl/);
+});
+
+test("every rule that deletes markup is one of the partner-logo strip's", () => {
   const deletions = rules.filter((r) => r.after === "");
-  assert.equal(deletions.length, 1);
-  assert.equal(deletions[0].path, "/check-hotel-availability");
+  assert.deepEqual(
+    deletions.map((r) => r.path),
+    ["/check-hotel-availability", "/check-hotel-availability"],
+  );
+  // the repeated Oberoi slide, and the Owl init that had no library to run
   assert.match(deletions[0].before, /42e947822c249f96\.png/);
+  assert.match(deletions[1].before, /owlCarousel/);
 });
 
 test("an edited row is left alone and reported, and other paths are untouched", () => {

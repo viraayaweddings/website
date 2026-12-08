@@ -476,39 +476,11 @@ $('button[data-bs-toggle="tab"]').on('shown.bs.tab', function (e) {
 });
 
 /*===============================
-  =    3. Deal Season Slider      =
+  =    3. Partner Logos           =
   =================================*/
 
-  // Four partner brands, shown twice. Slick only scrolls while there are more
-  // slides than it shows, so each step of this ladder stays under eight.
-  initSlick($('.check-hotal-aval-slider'), {
-    slidesToShow: 4,
-    slidesToScroll: 1,
-    dots: true,
-    arrows: true,
-    centerMode: true,
-    autoplay: true,
-    centerPadding: '0px',
-    autoplaySpeed: 2000,
-    prevArrow:"<button type='button' class='prev custom-arrow' aria-label='Previous slide'><i class='fa-light fa-angle-left'></i></button>",
-    nextArrow: "<button type='button' class='next custom-arrow' aria-label='Next slide'><i class='fa-light fa-angle-right'></i></button>",
-    responsive: [
-    {
-      breakpoint: 1200, // tablet
-      settings: {
-        slidesToShow: 3,
-        dots: true
-      }
-    },
-    {
-      breakpoint: 992, // mobile
-      settings: {
-        slidesToShow: 2,
-        dots: true
-      }
-    }
-  ]
-  });
+  // A static row of four brands under "Choose 250+ Indian Hotels", not a
+  // carousel: nothing to initialise here.
   
   
   
