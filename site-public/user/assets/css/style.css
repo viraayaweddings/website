@@ -509,7 +509,7 @@ input[type=button].btn--block {width: 100%;}
 .js-header nav.navbar {padding: 0;}
 /* The lockup is wide (about 2.5 : 1), so the brand box sets its width and the
    image fills it. The file is 800px wide: sharp at three times any of these. */
-.js-header .navbar-brand {width: 220px;max-width: 220px;margin-right: 24px;flex-shrink: 0;}
+.js-header .navbar-brand {width: 190px;max-width: 190px;margin-right: 24px;flex-shrink: 0;}
 .js-header .navbar-brand img {display: block;width: 100%;height: auto;max-height: none;}
 .js-header .navbar .main-menu .nav-item .nav-link {color: var(--brand-espresso);padding: 36px 15px;font-family: var(--brand-font-body);font-weight: 600;font-size: 14px;text-transform: uppercase;}
 .js-header .navbar .main-menu .nav-item.dropdown:hover .dropdown-menu {display: block;}
@@ -1634,7 +1634,7 @@ body .offcanvas.offcanvas-start {width: 100% !important;min-width: auto;border-r
     .js-header nav.navbar > .d-flex {gap: 34px;}
 }
 @media only screen and (max-width: 1200px) {
-    .js-header .navbar-brand {width: 190px;max-width: 190px;}
+    .js-header .navbar-brand {width: 170px;max-width: 170px;}
     .js-header .navbar .main-menu .nav-item .nav-link {padding: 36px 12px;}
     .day-section .form-control {padding: 0px 6px !important; font-size: 14px !important;}
 }
@@ -1649,7 +1649,7 @@ body .offcanvas.offcanvas-start {width: 100% !important;min-width: auto;border-r
 }
 @media only screen and (max-width: 992px) {
 .js-header nav.navbar {display: flex;flex-wrap: initial;justify-content: space-between;padding: 18px 0px;}
-.js-header .navbar-brand {width: 170px;max-width: 170px;}
+.js-header .navbar-brand {width: 150px;max-width: 150px;}
 .js-header .navbar .main-menu {max-width: 100%;width: 100%;position: fixed;background-color: var(--brand-ivory);border-top: solid 1px var(--brand-sand);right: 0;transform: translateY(-100%);transition: all 0.5s ease;z-index: -1;top: 0px;padding-top: 10px;}
 .js-header .navbar.open .main-menu {transform: translateY(0);overflow: auto; top: 100px;height: calc(100vh - 100px);}
 .js-header .navbar .nav-item .nav-link.btn {display: none;}
@@ -1732,7 +1732,7 @@ html, body {margin-top: 36px;}
 }
 
 @media only screen and (max-width: 767.98px) {
-.js-header .navbar-brand {width: 170px;max-width: 170px;}
+.js-header .navbar-brand {width: 150px;max-width: 150px;}
 .banner-wrapper .item .widget h1 {font-size: 38px;}
 .luxury-venues-wrapper .content-widget .content h2 {font-size: 30px;}
 .luxury-venues-wrapper .widget .search-box {width: 100% !important;}
@@ -1962,7 +1962,7 @@ body .offcanvas.offcanvas-start {height: 100dvh;}
     .js-header,
     .js-header nav.navbar {min-height: 92px;}
     .js-header .navbar.open .main-menu {top: 92px;height: calc(100dvh - 92px);}
-    .js-header .navbar-brand {width: 150px;max-width: 150px;}
+    .js-header .navbar-brand {width: 135px;max-width: 135px;}
     .main-footer .widget > img {width: 200px;}
     .main-footer .widget h5 {font-size: 19px;line-height: 1.45;margin-bottom: 28px !important;}
     .main-footer .footer-link ul {flex-direction: column;align-items: center;gap: 8px !important;}

@@ -25,6 +25,10 @@
  },
  {
   "before": "/media/ae82b1199e2e5dd43672bd0f71716faf5977e181b88059acac644a6aa2d7bf34.png",
-  "after": "/user/assets/images/viraaya-logo-light.webp"
+  "after": "/user/assets/images/viraaya-logo-footer.webp"
+ },
+ {
+  "before": "/user/assets/images/viraaya-logo-light.webp",
+  "after": "/user/assets/images/viraaya-logo-footer.webp"
  }
 ]

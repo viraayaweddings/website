@@ -479,21 +479,30 @@ $('button[data-bs-toggle="tab"]').on('shown.bs.tab', function (e) {
   =    3. Partner Logo Slider     =
   =================================*/
 
-  // Four partner brands, shown twice so the strip always has more slides than
-  // it shows: Slick only scrolls while it does, so every step stays under eight.
+  // Four partner brands, shown twice, gliding past at a steady pace like a
+  // ticker: no pause between steps (autoplaySpeed 0), linear easing, and no
+  // arrows or dots to stop it. Slick only scrolls while there are more slides
+  // than it shows, so every step of the ladder stays under eight.
   initSlick($('.check-hotal-aval-slider'), {
-    slidesToShow: 4,
+    slidesToShow: 5,
     slidesToScroll: 1,
-    dots: true,
-    arrows: true,
+    infinite: true,
     autoplay: true,
-    autoplaySpeed: 2000,
-    pauseOnHover: true,
-    prevArrow:"<button type='button' class='prev custom-arrow' aria-label='Previous slide'><i class='fa-light fa-angle-left'></i></button>",
-    nextArrow: "<button type='button' class='next custom-arrow' aria-label='Next slide'><i class='fa-light fa-angle-right'></i></button>",
+    autoplaySpeed: 0,
+    speed: 3000,
+    cssEase: 'linear',
+    arrows: false,
+    dots: false,
+    pauseOnHover: false,
+    pauseOnFocus: false,
+    draggable: false,
+    swipe: false,
+    touchMove: false,
+    accessibility: false,
     responsive: [
-      { breakpoint: 1200, settings: { slidesToShow: 3 } },
-      { breakpoint: 992, settings: { slidesToShow: 2 } }
+      { breakpoint: 1200, settings: { slidesToShow: 4 } },
+      { breakpoint: 992, settings: { slidesToShow: 3 } },
+      { breakpoint: 576, settings: { slidesToShow: 2 } }
     ]
   });
   
