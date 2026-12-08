@@ -883,5 +883,10 @@
   "path": "/about-us",
   "before": "Backed by over a decade of industry experience",
   "after": "Backed by years of industry experience"
+ },
+ {
+  "path": "/terms-of-use",
+  "before": "you confirm that you meet this requirement.",
+  "after": "you confirm that you meet these requirements."
  }
 ]
