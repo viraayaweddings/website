@@ -67,12 +67,23 @@ test("a row mixing CRLF and LF inside one paragraph is still rewritten", () => {
 test("no rule drops or adds a container element, except the two repairs", () => {
   const blocks = (s) => (s.match(/<\/?(div|section|ul|li|h[1-6]|button)\b/g) ?? []).join();
   const changed = rules.filter(
-    (r) => !/polic|terms/.test(r.path) && !r.before.includes("faqItem9") && blocks(r.before) !== blocks(r.after),
+    (r) =>
+      !/polic|terms/.test(r.path) &&
+      !r.before.includes("faqItem9") &&
+      r.after !== "" &&
+      blocks(r.before) !== blocks(r.after),
   );
   // The repairs put back the container boundary an earlier version of the
   // Mission and Vision rules dropped; their `before` is that broken output.
   assert.equal(changed.length, 2);
   for (const repair of changed) assert.ok(rules.some((r) => r !== repair && r.after === repair.after));
+});
+
+test("the only rule that deletes markup is the repeated partner logo", () => {
+  const deletions = rules.filter((r) => r.after === "");
+  assert.equal(deletions.length, 1);
+  assert.equal(deletions[0].path, "/check-hotel-availability");
+  assert.match(deletions[0].before, /42e947822c249f96\.png/);
 });
 
 test("an edited row is left alone and reported, and other paths are untouched", () => {
@@ -89,6 +100,6 @@ test("the new policy pages exist and link each other", () => {
     const html = readFileSync(fileFor(path), "utf8");
     assert.match(html, new RegExp(`<title>${title} - Viraaya Weddings</title>`));
     assert.match(html, new RegExp(`<link rel="canonical" href="${path}">`));
-    assert.match(html, /support@viraayaweddings\.com/);
+    assert.match(html, /info@viraayaweddings\.com/);
   }
 });

@@ -481,6 +481,7 @@ A successful sign-in calls `clearRateLimit`.
 | `0008_venue_wedding_types.sql` | venue_types, `hotels.wedding_types` |
 | `0013_homepage_copy_2026_12.sql` | No schema change: moves the home hero slides to the December 2026 copy, field by field, only where a field still holds its seeded wording |
 | `0014_page_descriptions_2026_12.sql` | No schema change: new search descriptions for `/about-us` and `/terms-of-use` in `static_pages.meta_description`, only where each still holds its seeded text |
+| `0015_contact_email_and_experience_2026_12.sql` | No schema change: the `info@` contact address in the `settings` row, and the years-of-experience wording in `blog_posts.body_html`, only where each still holds its seeded text |
 
 Regenerate with `npm run db:generate` after editing `worker/db/schema.ts`;
 `drizzle.config.ts` writes here. Applied at runtime on first database access,

@@ -39,6 +39,10 @@ import {
   TEMPLATE_PATHS,
   transform as copyTransform,
 } from "./lib/content-copy-transform.mjs";
+import {
+  SITE_TEXT_MARKER,
+  transform as siteTextTransform,
+} from "./lib/site-text-transform.mjs";
 
 const apply = process.argv.includes("--apply");
 const ifConfigured = process.argv.includes("--if-configured");
@@ -59,7 +63,7 @@ let failures = 0;
 const updates = { page_templates: [], static_pages: [] };
 
 /**
- * Both stored-markup transforms, in one pass over each row.
+ * Every stored-markup transform, in one pass over each row.
  *
  * They are separate changes -- one detached the pages from the data compiled
  * into them, the other turned the hotel picker into a budget picker -- but a
@@ -89,6 +93,10 @@ const PASSES = [
     run: (html, _path, copyPath) => copyTransform(html, copyPath),
     always: (_path, copyPath) => COPY_PATHS.has(copyPath),
   },
+  // The same document's two corrections that belong to no single page: the
+  // years-of-experience figure and the support@ address. Plain text, matched
+  // on every row, so the shells get them too.
+  { name: "site-text", marker: SITE_TEXT_MARKER, run: (html) => siteTextTransform(html) },
 ];
 
 /**

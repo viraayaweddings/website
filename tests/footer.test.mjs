@@ -20,7 +20,7 @@ import { renderFooter } from "../worker/site/footer.ts";
 const SETTINGS = {
   phone: "+91 81302 22141",
   whatsappNumber: "918130222141",
-  email: "support@viraayaweddings.com",
+  email: "info@viraayaweddings.com",
   addressLines: ["Chattarpur Mandir Rd, Ansal Villas,", "Satbari, New Delhi,", "Delhi - 110074"],
   instagramUrl: "https://www.instagram.com/viraayaweddings/",
   linkedinUrl: "https://www.linkedin.com/company/viraaya-weddings/",

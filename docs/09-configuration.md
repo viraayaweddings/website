@@ -195,7 +195,7 @@ so a shell edited on disk does not reach an existing row by deploying.
 `stored:deploy` is the exception, and the reason markup changes to the
 calculators are written as transforms rather than as new shells. It runs
 `scripts/migrate-stored-pages.mjs`, which **edits stored markup in place** — so
-an admin's own edits to a page survive — and applies both passes:
+an admin's own edits to a page survive — and applies every pass:
 
 | Pass | Transform | What it does |
 | --- | --- | --- |
@@ -204,8 +204,9 @@ an admin's own edits to a page survive — and applies both passes:
 | `packages` | `scripts/lib/unpublish-packages-transform.mjs` | Unpublishes the wedding packages area: drops its header and footer links, and marks its five pages `noindex` |
 | `brand` | `scripts/lib/brand-markup-transform.mjs` | Applies the 2026 brand standard's markup changes (inline colours, the enquiry popup's fonts, the old Google Fonts link) as line rules from `brand-markup-rules.json`; a line that differs from its rule is left alone |
 | `copy` | `scripts/lib/content-copy-transform.mjs` | Applies the December 2026 website copy (home shell, About Us, Check Hotel Availability, Wedding Consultation, Privacy Policy, Terms of Use) as `{ path, before, after }` rules from `content-copy-rules.json`; a row edited in the panel since is reported with `~` and left alone. The files carry the same copy via `node scripts/apply-content-copy.mjs --apply` |
+| `site-text` | `scripts/lib/site-text-transform.mjs` | Applies the same document's two corrections that belong to no single page — the years-of-experience figure and the `support@` address — as plain `{ before, after }` rules from `site-text-rules.json`, on every row, so the shells get them too; text an admin rewrote no longer matches and is left alone |
 
-Both are idempotent, which is what makes running them on every deploy safe:
+All are idempotent, which is what makes running them on every deploy safe:
 each rewrites a row once and is a no-op afterwards.
 
 The matching pass over the **files** — `site-public/**/*.html` and

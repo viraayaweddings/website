@@ -18,6 +18,7 @@ import migration0011 from "../../drizzle-pg/0011_protect_owner_account.sql?raw";
 import migration0012 from "../../drizzle-pg/0012_calculator_budgets.sql?raw";
 import migration0013 from "../../drizzle-pg/0013_homepage_copy_2026_12.sql?raw";
 import migration0014 from "../../drizzle-pg/0014_page_descriptions_2026_12.sql?raw";
+import migration0015 from "../../drizzle-pg/0015_contact_email_and_experience_2026_12.sql?raw";
 import type { Db } from "./client";
 import { splitStatements } from "./migrations";
 
@@ -37,6 +38,7 @@ const PG_MIGRATIONS: ReadonlyArray<{ name: string; sql: string }> = [
   { name: "0012_calculator_budgets", sql: migration0012 },
   { name: "0013_homepage_copy_2026_12", sql: migration0013 },
   { name: "0014_page_descriptions_2026_12", sql: migration0014 },
+  { name: "0015_contact_email_and_experience_2026_12", sql: migration0015 },
 ];
 
 const MIGRATION_LOCK_KEY = 842_001;
