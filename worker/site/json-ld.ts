@@ -29,14 +29,14 @@ function absolute(origin: string, path: string): string {
 }
 
 /**
- * The logo, as R2 serves it.
+ * The logo, as a static asset under site-public.
  *
  * Written out rather than looked up: structured data is emitted on every page
  * and must not wait on a query. The key is a content hash, so it only changes
  * if the logo file itself does -- and the file is not something the panel
  * edits.
  */
-const LOGO_PATH = "/media/94d6073808c4bd221823a125de8681da5047134d0de1ec74082a349cfaf799c6.png";
+const LOGO_PATH = "/user/assets/images/viraaya-logo.png";
 
 /**
  * Splits the stored address lines into the fields a PostalAddress actually has.

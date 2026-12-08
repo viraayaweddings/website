@@ -14,5 +14,17 @@
  {
   "before": "support@viraayaweddings.com",
   "after": "info@viraayaweddings.com"
+ },
+ {
+  "before": "<img src=\"/media/94d6073808c4bd221823a125de8681da5047134d0de1ec74082a349cfaf799c6.png\" alt=\"logo\" class=\"img-fluid\"",
+  "after": "<img src=\"/user/assets/images/viraaya-logo.webp\" width=\"800\" height=\"314\" alt=\"Viraaya Weddings\" class=\"img-fluid\""
+ },
+ {
+  "before": "/media/94d6073808c4bd221823a125de8681da5047134d0de1ec74082a349cfaf799c6.png",
+  "after": "/user/assets/images/viraaya-logo.png"
+ },
+ {
+  "before": "/media/ae82b1199e2e5dd43672bd0f71716faf5977e181b88059acac644a6aa2d7bf34.png",
+  "after": "/user/assets/images/viraaya-logo-light.webp"
  }
 ]

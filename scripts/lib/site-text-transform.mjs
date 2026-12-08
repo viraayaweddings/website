@@ -12,6 +12,12 @@
  * `venue:c` every venue on it -- so a rule written for "/about-us" never sees
  * them. These rules are plain text and run on every row instead.
  *
+ *
+ * The same pass carries the new Viraaya Weddings lockup: the header logo, the
+ * og/twitter image and the footer logo were R2 objects named by content hash,
+ * and every row names them. They now point at static files under
+ * /user/assets/images, so these rules swap the paths on every stored row.
+ *
  * A row is rewritten only where the old text is there exactly, so wording an
  * admin has since changed in the panel is left alone, and `transform` is a
  * no-op once a row is current: no rule's `before` appears in any `after`.

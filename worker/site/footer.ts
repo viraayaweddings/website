@@ -22,7 +22,7 @@ import { escapeHtml } from "./escape.ts";
 import type { SiteSettings } from "./settings.ts";
 
 /** The one image in the footer, at the size the old markup rendered it. */
-const LOGO_SRC = "/media/ae82b1199e2e5dd43672bd0f71716faf5977e181b88059acac644a6aa2d7bf34.png";
+const LOGO_SRC = "/user/assets/images/viraaya-logo-light.webp";
 
 interface Link {
   href: string;
@@ -174,7 +174,7 @@ export function renderFooter(values: SiteSettings, year: number): string {
     `<div class="vw-footer-card">` +
     `<div class="vw-footer-card-row">` +
     `<a class="vw-footer-logo" href="/" aria-label="Viraaya Weddings — home">` +
-    `<img src="${LOGO_SRC}" width="140" height="67" alt="Viraaya Weddings" loading="lazy" decoding="async">` +
+    `<img src="${LOGO_SRC}" width="200" height="79" alt="Viraaya Weddings" loading="lazy" decoding="async">` +
     `</a>` +
     `<nav class="vw-footer-nav" aria-label="Footer">${nav}</nav>` +
     `</div>` +

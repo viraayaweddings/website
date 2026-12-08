@@ -71,6 +71,7 @@ test("no rule drops or adds a container element, except the two repairs", () => 
       !/polic|terms/.test(r.path) &&
       !r.before.includes("faqItem9") &&
       !r.before.includes("check-hotal-aval-slider") &&
+      !r.before.includes("partner-logos-row") &&
       r.after !== "" &&
       blocks(r.before) !== blocks(r.after),
   );
@@ -80,14 +81,18 @@ test("no rule drops or adds a container element, except the two repairs", () => 
   for (const repair of changed) assert.ok(rules.some((r) => r !== repair && r.after === repair.after));
 });
 
-test("the partner logos become a static row of four, each brand once", () => {
-  const rule = rules.find((r) => r.before.includes("check-hotal-aval-slider"));
+test("the partner logos are a slider of the four brands, each shown twice", () => {
+  const strip = rules.filter((r) => r.after.includes("check-hotal-aval-slider"));
   const logos = (s) => (s.match(/legacy\/[a-f0-9]{16}\.png/g) ?? []);
-  assert.equal(logos(rule.before).length, 8);
-  assert.deepEqual(logos(rule.after).length, 4);
-  assert.equal(new Set(logos(rule.after)).size, 4);
-  // nothing is left for a carousel to attach to
-  assert.doesNotMatch(rule.after, /slider|slick|owl/);
+  // the original eight-slide slider, and the static row an earlier deploy left
+  assert.equal(strip.length, 2);
+  assert.match(strip[0].before, /check-hotal-aval-slider/);
+  assert.match(strip[1].before, /partner-logos-row/);
+  for (const rule of strip) {
+    assert.equal(logos(rule.after).length, 8);
+    assert.equal(new Set(logos(rule.after)).size, 4);
+    assert.doesNotMatch(rule.after, /Partner Hotel/);
+  }
 });
 
 test("every rule that deletes markup is one of the partner-logo strip's", () => {

@@ -476,11 +476,26 @@ $('button[data-bs-toggle="tab"]').on('shown.bs.tab', function (e) {
 });
 
 /*===============================
-  =    3. Partner Logos           =
+  =    3. Partner Logo Slider     =
   =================================*/
 
-  // A static row of four brands under "Choose 250+ Indian Hotels", not a
-  // carousel: nothing to initialise here.
+  // Four partner brands, shown twice so the strip always has more slides than
+  // it shows: Slick only scrolls while it does, so every step stays under eight.
+  initSlick($('.check-hotal-aval-slider'), {
+    slidesToShow: 4,
+    slidesToScroll: 1,
+    dots: true,
+    arrows: true,
+    autoplay: true,
+    autoplaySpeed: 2000,
+    pauseOnHover: true,
+    prevArrow:"<button type='button' class='prev custom-arrow' aria-label='Previous slide'><i class='fa-light fa-angle-left'></i></button>",
+    nextArrow: "<button type='button' class='next custom-arrow' aria-label='Next slide'><i class='fa-light fa-angle-right'></i></button>",
+    responsive: [
+      { breakpoint: 1200, settings: { slidesToShow: 3 } },
+      { breakpoint: 992, settings: { slidesToShow: 2 } }
+    ]
+  });
   
   
   

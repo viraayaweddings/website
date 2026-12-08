@@ -507,8 +507,10 @@ input[type=button].btn--block {width: 100%;}
 /* START HEADER */
 .js-header {position: fixed; width: 100%; top: 0;background-color: var(--brand-ivory);z-index: 9999999;border-bottom: solid 1px var(--brand-sand);}
 .js-header nav.navbar {padding: 0;}
-.js-header .navbar-brand {max-width: 158px;margin-right: 24px;}
-.js-header .navbar-brand img {width: auto;max-height: 92px;}
+/* The lockup is wide (about 2.5 : 1), so the brand box sets its width and the
+   image fills it. The file is 800px wide: sharp at three times any of these. */
+.js-header .navbar-brand {width: 220px;max-width: 220px;margin-right: 24px;flex-shrink: 0;}
+.js-header .navbar-brand img {display: block;width: 100%;height: auto;max-height: none;}
 .js-header .navbar .main-menu .nav-item .nav-link {color: var(--brand-espresso);padding: 36px 15px;font-family: var(--brand-font-body);font-weight: 600;font-size: 14px;text-transform: uppercase;}
 .js-header .navbar .main-menu .nav-item.dropdown:hover .dropdown-menu {display: block;}
 .js-header .navbar .main-menu .dropdown-menu li a {font-size: 16px;padding: 16px 24px;letter-spacing: 0.5px;color: var(--brand-espresso);}
@@ -563,7 +565,7 @@ ul#hotelTabs li button:hover {background: var(--brand-ivory);color: var(--brand-
    editing that attribute in 49 database rows and 292 files. Note the child
    combinator: a `.main-footer .widget img` rule has the same specificity and
    would lose to this one on order. */
-.main-footer .widget > img {width: 200px;max-width: 100%;height: auto;}
+.main-footer .widget > img {width: 240px;max-width: 100%;height: auto;}
 .main-footer .widget p {max-width: 400px; font-weight: 400;font-size: 17px;}
 .main-footer .widget .contact-us label {font-size: 22px;}
 .main-footer .widget .contact-us .social-icon li a {width: 40px;display: inline-block;text-align: center;font-size: 26px;color: var(--brand-ivory);padding-left: 0px;}
@@ -810,8 +812,8 @@ ul#hotelTabs li button:hover {background: var(--brand-ivory);color: var(--brand-
 .partners-wrapper .widget .queries h5 {margin-top: 6px;letter-spacing: 0.02em;}
 .partners-wrapper .widget .queries {margin-right: 33px;display: flex;flex-direction: column;justify-content: center;}
 .partners-wrapper .widget .partners-logos {margin-bottom: 70px;}
-.partner-logos-row {display: flex;flex-wrap: wrap;align-items: center;justify-content: center;}
-.partner-logos-row .item img {width: 100px;height: auto;}
+.check-hotal-aval-slider .slick-track {display: flex;align-items: center;}
+.check-hotal-aval-slider .slick-slide img {width: 100px;height: auto;margin: 0 auto;}
 .partners-wrapper .widget .btn {width: 229px;height: 64px;padding: 25px 0px;}
 .partners-wrapper .img-widget {text-align: right;}
 .luxury-feedback {background: linear-gradient(180deg, var(--brand-ivory), var(--brand-sand));padding: 30px 0px;}
@@ -1632,7 +1634,7 @@ body .offcanvas.offcanvas-start {width: 100% !important;min-width: auto;border-r
     .js-header nav.navbar > .d-flex {gap: 34px;}
 }
 @media only screen and (max-width: 1200px) {
-    .js-header .navbar-brand {max-width: 140px;}
+    .js-header .navbar-brand {width: 190px;max-width: 190px;}
     .js-header .navbar .main-menu .nav-item .nav-link {padding: 36px 12px;}
     .day-section .form-control {padding: 0px 6px !important; font-size: 14px !important;}
 }
@@ -1647,8 +1649,7 @@ body .offcanvas.offcanvas-start {width: 100% !important;min-width: auto;border-r
 }
 @media only screen and (max-width: 992px) {
 .js-header nav.navbar {display: flex;flex-wrap: initial;justify-content: space-between;padding: 18px 0px;}
-.js-header .navbar-brand {max-width: 88px;}
-.js-header .navbar-brand img {max-height: 64px;}
+.js-header .navbar-brand {width: 170px;max-width: 170px;}
 .js-header .navbar .main-menu {max-width: 100%;width: 100%;position: fixed;background-color: var(--brand-ivory);border-top: solid 1px var(--brand-sand);right: 0;transform: translateY(-100%);transition: all 0.5s ease;z-index: -1;top: 0px;padding-top: 10px;}
 .js-header .navbar.open .main-menu {transform: translateY(0);overflow: auto; top: 100px;height: calc(100vh - 100px);}
 .js-header .navbar .nav-item .nav-link.btn {display: none;}
@@ -1731,7 +1732,7 @@ html, body {margin-top: 36px;}
 }
 
 @media only screen and (max-width: 767.98px) {
-.js-header .navbar-brand {max-width: 88px;}
+.js-header .navbar-brand {width: 170px;max-width: 170px;}
 .banner-wrapper .item .widget h1 {font-size: 38px;}
 .luxury-venues-wrapper .content-widget .content h2 {font-size: 30px;}
 .luxury-venues-wrapper .widget .search-box {width: 100% !important;}
@@ -1961,9 +1962,8 @@ body .offcanvas.offcanvas-start {height: 100dvh;}
     .js-header,
     .js-header nav.navbar {min-height: 92px;}
     .js-header .navbar.open .main-menu {top: 92px;height: calc(100dvh - 92px);}
-    .js-header .navbar-brand {max-width: 72px;}
-    .js-header .navbar-brand img {max-height: 60px;}
-    .main-footer .widget > img {width: 150px;}
+    .js-header .navbar-brand {width: 150px;max-width: 150px;}
+    .main-footer .widget > img {width: 200px;}
     .main-footer .widget h5 {font-size: 19px;line-height: 1.45;margin-bottom: 28px !important;}
     .main-footer .footer-link ul {flex-direction: column;align-items: center;gap: 8px !important;}
     .main-footer .footer-link .gap-4 {gap: 8px !important;}
@@ -2091,6 +2091,8 @@ ul#hotelTabs .nav-link.active {
         margin-left: 0 !important;
         margin-right: 0 !important;
     }
+    .check-hotal-aval-slider,
+    .check-hotal-aval-slider .slick-list,
     .banner-bottom-list,
     .banner-bottom-list .container,
     .banner-bottom-list .stats-slider,
