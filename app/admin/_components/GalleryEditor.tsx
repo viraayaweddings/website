@@ -265,7 +265,7 @@ export function GalleryEditor({ initial }: { initial: GalleryRowInput[] }) {
               return (
                 <div
                   key={row.key}
-                  className="grid gap-3 rounded-[10px] border p-3 sm:grid-cols-[1fr_1fr_auto]"
+                  className="grid gap-3 rounded-[10px] border p-3 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_auto]"
                   style={{ borderColor: "var(--line)", background: "var(--surface-2)" }}
                 >
                   <MediaPicker

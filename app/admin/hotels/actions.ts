@@ -450,6 +450,13 @@ export async function updateHotelAction(formData: FormData): Promise<void> {
   const thumbnailImage = readMediaPath(text("thumbnailImage", 400), target);
   const ogImage = readMediaPath(text("ogImage", 400), target);
 
+  // Read before the transaction, never inside it: these lookups go through the
+  // shared client, which has a single connection, and the transaction already
+  // holds it. Awaiting them inside left the save waiting on itself until the
+  // function timed out, and every other request on the instance queued behind.
+  const externalHotelId = await readCalculatorHotelId(text("externalHotelId", 20), target);
+  const weddingTypes = await readWeddingTypes(formData);
+
   // One transaction: a venue that moved has to be repointed everywhere it is
   // referenced, and a failure between the two writes would drop it from every
   // city page and nearby strip while leaving the venue itself at its new URL.
@@ -485,8 +492,8 @@ export async function updateHotelAction(formData: FormData): Promise<void> {
       cityLabel: text("cityLabel", 200),
       venueCategory: text("venueCategory", 120),
       cardPax: text("cardPax", 60),
-      externalHotelId: await readCalculatorHotelId(text("externalHotelId", 20), target),
-      weddingTypes: await readWeddingTypes(formData),
+      externalHotelId,
+      weddingTypes,
       listingPosition: readListingPosition(formData),
       updatedAt: new Date(),
     })
