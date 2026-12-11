@@ -13,6 +13,7 @@
  */
 import { escapeHtml } from "./escape.ts";
 import type { HotelGalleryImage, HotelHighlight } from "../db/schema.ts";
+import { GALLERY_CATEGORIES, toGalleryCategory } from "./gallery-categories.ts";
 
 /**
  * The stored Event Spaces Gallery.
@@ -29,7 +30,12 @@ export function parseGallery(value: string): HotelGalleryImage[] {
     if (!Array.isArray(parsed)) return [];
     return parsed
       .filter((item) => Boolean(item) && typeof item === "object")
-      .map((item) => ({ image: String(item.image ?? ""), caption: String(item.caption ?? "") }))
+      .map((item) => {
+        const image: HotelGalleryImage = { image: String(item.image ?? ""), caption: String(item.caption ?? "") };
+        const category = toGalleryCategory(item.category);
+        if (category) image.category = category;
+        return image;
+      })
       .filter((item) => item.image);
   } catch {
     return [];
@@ -82,12 +88,12 @@ export function renderGallery(images: HotelGalleryImage[], venueName: string): s
   const name = escapeHtml(venueName);
 
   return images
-    .map(({ image, caption }) => {
+    .map(({ image, caption, category }) => {
       const src = escapeHtml(image);
       // A picture with no caption still needs an accessible name and a lightbox
       // label; the venue name is the only thing true of every image.
       const label = escapeHtml(caption || venueName);
-      return `<figure class="position-relative" data-aos="fade-up">
+      return `<figure class="position-relative" data-aos="fade-up"${tabAttribute(category)}>
     <img class="img-fluid w-100" alt="${label}" src="${src}" style="opacity: 1;" decoding="async" loading="lazy" >
     <div class="content-widget w-100 px-4 py-3 d-flex justify-content-between align-items-center position-absolute b-0">
         <h4>${name}</h4>
@@ -101,11 +107,64 @@ export function renderGallery(images: HotelGalleryImage[], venueName: string): s
 /** The thumbnail strip beneath the gallery, in the same order and count. */
 export function renderGalleryThumbnails(images: HotelGalleryImage[], venueName: string): string {
   return images
-    .map(({ image, caption }) => {
+    .map(({ image, caption, category }) => {
       const label = escapeHtml(`${caption || venueName} thumbnail`);
-      return `<figure>
+      return `<figure${tabAttribute(category)}>
     <img src="${escapeHtml(image)}" class="img-fluid" alt="${label}" decoding="async" loading="lazy">
 </figure>`;
+    })
+    .join("\n");
+}
+
+function tabAttribute(category: HotelGalleryImage["category"]): string {
+  return category ? ` data-gallery-tab="${category}"` : "";
+}
+
+/**
+ * The gallery in the order the page shows it: grouped by tab, tabs in their
+ * fixed order, stored order kept within each tab. A picture with no tab goes
+ * under the first tab, so a half-sorted gallery loses nothing.
+ *
+ * A gallery with no categorised picture at all is returned untouched: it is
+ * still the single "Photo Gallery" it was before tabs existed.
+ */
+export function arrangeGallery(images: HotelGalleryImage[]): HotelGalleryImage[] {
+  if (!images.some((image) => image.category)) return images;
+  const first = GALLERY_CATEGORIES.find((tab) => images.some((image) => image.category === tab.id))!.id;
+  return GALLERY_CATEGORIES.flatMap(({ id }) =>
+    images
+      .filter((image) => (image.category ?? first) === id)
+      .map((image) => ({ ...image, category: id })),
+  );
+}
+
+/**
+ * The tab buttons over the gallery, one per tab that has a picture, the first
+ * one active. Null when the gallery has no tabs, which leaves the shell's own
+ * single "Photo Gallery" tab in place.
+ *
+ * Same classes as the shell's button so they look the same; no
+ * `data-bs-toggle`, because there is one slider and the tabs filter it
+ * (/js/hotel-gallery-tabs.js) rather than switching between panes -- a second
+ * slick pair would have to be paired with its own thumbnails by selector, and
+ * slick measures a hidden pane as zero wide.
+ */
+export function renderGalleryTabs(images: HotelGalleryImage[]): string | null {
+  const arranged = arrangeGallery(images);
+  if (!arranged.some((image) => image.category)) return null;
+  const tabs = GALLERY_CATEGORIES.filter(({ id }) => arranged.some((image) => image.category === id));
+
+  return tabs
+    .map(({ id, label }, index) => {
+      const active = index === 0;
+      return `<li class="nav-item" role="presentation">
+    <button class="font-family02 position-relative fs-12 fw-600 d-flex align-items-center bg-transparent border-0 text-primary nav-link tab-btn${active ? " active" : ""}" data-gallery-tab-button="${id}" type="button" aria-selected="${active}" role="tab">
+        ${escapeHtml(label.toUpperCase())}
+        <span class="icon">
+            <img src="/user/assets/images/arrow.svg" alt="" decoding="async" loading="lazy">
+        </span>
+    </button>
+</li>`;
     })
     .join("\n");
 }

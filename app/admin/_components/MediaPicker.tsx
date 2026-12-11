@@ -34,6 +34,7 @@ export function MediaPicker({
   required,
   hint,
   shape = "wide",
+  onChange,
 }: {
   label: string;
   /** Hidden field the chosen `/media/...` path is written to. */
@@ -43,8 +44,14 @@ export function MediaPicker({
   hint?: string;
   /** Wide for banners, card for thumbnails and social images. */
   shape?: "wide" | "card";
+  /** Told of every change, for a parent that keeps the value in its own state. */
+  onChange?: (value: string) => void;
 }) {
-  const [value, setValue] = useState(defaultValue);
+  const [value, setValueState] = useState(defaultValue);
+  const setValue = (next: string) => {
+    setValueState(next);
+    onChange?.(next);
+  };
   const [open, setOpen] = useState(false);
 
   const box = shape === "wide" ? "h-24 w-40" : "h-24 w-24";

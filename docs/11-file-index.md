@@ -154,6 +154,7 @@ Searchable inventory of meaningful project files.
 | `site/hotel.ts` | Hotel data loading | schema |
 | `site/hotel-inject.ts` | Hotel HTML patches | hotel.ts |
 | `site/hotel-gallery.ts` | The venue Event Spaces Gallery, stored and rendered | escape |
+| `site/gallery-categories.ts` | The gallery tabs (Resort / Room / Activity View) and folder-name matching | (none) |
 | `site/venue-listing.ts` | City listing cards | schema |
 | `site/venue-listing-data.ts` | Loads the listing payload for a city | venue-listing-payload |
 | `site/venue-listing-payload.ts` | Builds the JSON the listing script reads | schema |

@@ -15,9 +15,11 @@ import { onContentChanged } from "./content-version";
 // from one place; the gallery lives apart because it needs no database access
 // and is therefore loadable -- and testable -- on its own.
 export {
+  arrangeGallery,
   galleryFor,
   parseGallery,
   renderGallery,
+  renderGalleryTabs,
   renderGalleryThumbnails,
 } from "./hotel-gallery";
 

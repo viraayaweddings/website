@@ -9,7 +9,9 @@ import { parseFaqs } from "./blog";
 import {
   parseHighlights,
   galleryFor,
+  arrangeGallery,
   renderGallery,
+  renderGalleryTabs,
   renderGalleryThumbnails,
   renderHighlights,
   renderHotelFaqItems,
@@ -203,7 +205,25 @@ export function applyHotelHandlers(
   // from. Both sliders render the one resolved list: slick pairs them by index,
   // so a main slider and a thumbnail strip of different lengths scroll onto
   // blanks.
-  const gallery = galleryFor(hotel, highlights);
+  const gallery = arrangeGallery(galleryFor(hotel, highlights));
+  const galleryTabs = renderGalleryTabs(gallery);
+  if (galleryTabs) {
+    // The shell's one "Photo Gallery" button becomes a button per tab.
+    rewriter.on("ul.pill-tabs", {
+      element(element) {
+        element.setInnerContent(galleryTabs, { html: true });
+      },
+    });
+  }
+  // On every venue page, tabs or not: besides switching tabs, it keeps the
+  // thumbnail strip looping when a gallery has too few pictures for slick to
+  // loop it on its own.
+  rewriter.on("body", {
+    element(element) {
+      element.append('<script src="/js/hotel-gallery-tabs.js" defer></script>', { html: true });
+    },
+  });
+
   rewriter.on(".slider.main-slider", {
     element(element) {
       element.setInnerContent(renderGallery(gallery, hotel.name), { html: true });

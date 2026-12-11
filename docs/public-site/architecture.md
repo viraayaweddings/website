@@ -134,4 +134,5 @@ See [Website ↔ Admin Map](./website-admin-map.md).
 | `worker/lead-email.ts` | Form handler |
 | `worker/calculator-data.ts` | Pricing and search data |
 | `site-public/js/lead-forms.js` | Form client |
+| `site-public/js/hotel-gallery-tabs.js` | Venue gallery tabs and the looping thumbnail strip |
 | `site-public/index.html` | Homepage markup |

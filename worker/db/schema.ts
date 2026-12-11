@@ -1,6 +1,7 @@
 /**
  * Admin panel database schema (PostgreSQL).
  */
+import type { GalleryCategory } from "../site/gallery-categories.ts";
 import { bigint, index, integer, pgTable, serial, text, timestamp, uniqueIndex } from "drizzle-orm/pg-core";
 
 /** Roles, most privileged first. `admin` may manage users and settings. */
@@ -379,6 +380,12 @@ export interface HotelHighlight {
 export interface HotelGalleryImage {
   image: string;
   caption: string;
+  /**
+   * Which tab the picture sits under. Absent on galleries saved before tabs
+   * existed; a gallery with no categorised picture renders as the single
+   * "Photo Gallery" tab it always had.
+   */
+  category?: GalleryCategory;
 }
 
 /* ------------------------------------------------------------------ *

@@ -13,6 +13,7 @@
 import { readRowIndices, TooManyRowsError } from "./form-rows.ts";
 import { readMediaPathValue } from "./media-path.ts";
 import type { HotelGalleryImage } from "../db/schema.ts";
+import { toGalleryCategory } from "../site/gallery-categories.ts";
 
 /** Long enough for a sentence; the caption is a label, not a paragraph. */
 const MAX_CAPTION = 300;
@@ -56,10 +57,15 @@ export function readGalleryRows(formData: FormData): GalleryRowsResult {
     if (!result.path) continue;
 
     const caption = String(formData.get(`gallery_caption_${index}`) || "").trim();
-    images.push({
+    const image: HotelGalleryImage = {
       image: result.path.slice(0, MAX_PATH),
       caption: caption.slice(0, MAX_CAPTION),
-    });
+    };
+    // Anything that is not one of the known tabs is stored as "no tab" rather
+    // than refused: the page puts an untabbed picture under the first tab.
+    const category = toGalleryCategory(formData.get(`gallery_category_${index}`));
+    if (category) image.category = category;
+    images.push(image);
   }
 
   return { images };

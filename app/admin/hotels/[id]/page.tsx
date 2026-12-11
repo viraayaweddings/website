@@ -14,6 +14,7 @@ import { loadAllVenueTypes, parseWeddingTypes } from "@/worker/site/venue-types"
 import { AdminShell } from "../../_components/AdminShell";
 import { CsrfField } from "../../_components/CsrfField";
 import { SubmitButton, UnsavedGuard, VersionField } from "../../_components/FormControls";
+import { GalleryEditor } from "../../_components/GalleryEditor";
 import { MediaPicker } from "../../_components/MediaPicker";
 import { RichText } from "../../_components/RichText";
 import {
@@ -179,31 +180,10 @@ export default async function EditHotelPage({
           <Card pad={false}>
             <CardHead
               title="Event Spaces Gallery"
-              hint="Clear a picture to remove it. Rows render in this order; blank rows are ignored."
+              hint="Pictures show on the page under these tabs, in this order. Empty tabs are hidden."
               icon="sparkle"
             />
-            <div className="vw-card-pad space-y-3">
-              {Array.from({ length: gallery.length + SPARE_ROWS }, (_, index) => (
-                <div
-                  key={index}
-                  className="grid gap-3 rounded-[10px] border p-3 sm:grid-cols-2"
-                  style={{ borderColor: "var(--line)", background: "var(--surface-2)" }}
-                >
-                  <MediaPicker
-                    label={`Picture ${index + 1}`}
-                    name={`gallery_image_${index}`}
-                    defaultValue={gallery[index]?.image ?? ""}
-                    shape="wide"
-                  />
-                  <Field
-                    label="Caption"
-                    name={`gallery_caption_${index}`}
-                    defaultValue={gallery[index]?.caption}
-                    hint="Shown in the lightbox and read by screen readers. Defaults to the venue name."
-                  />
-                </div>
-              ))}
-            </div>
+            <GalleryEditor initial={gallery} />
           </Card>
 
           <Card pad={false}>
