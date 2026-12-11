@@ -38,6 +38,18 @@ const DEPRECATED_FORM_ACTION = /\baction="\/(?:contact\/save|blog-form-submit)"/
 const GTAG_INLINE =
   /<!-- Google tag \(gtag\.js\) -->[\s\S]*?gtag\('config',\s*'G-8KV1YV2GD8'\);\s*<\/script>/gi;
 
+/**
+ * Google Tag Manager, on every public page and independent of the cookie
+ * banner: it loads whether or not a visitor accepts analytics. Injected here
+ * rather than written into each shell so stored (database) pages get it too.
+ */
+const GTM_ID = "GTM-N9XGRCBB";
+const GTM_SNIPPET =
+  "<script>window.dataLayer=window.dataLayer||[];" +
+  "function gtag(){dataLayer.push(arguments);}" +
+  "dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});</script>" +
+  `<script async src="https://www.googletagmanager.com/gtm.js?id=${GTM_ID}"></script>`;
+
 const SKIP_LINK =
   '<a href="#main-content" class="vw-skip-link">Skip to main content</a>';
 
@@ -282,6 +294,9 @@ function enhanceBlogSidebarForm(html: string): string {
 function injectEnhancements(html: string, pathname: string): string {
   let next = html;
   next = next.replace(GTAG_INLINE, "");
+  if (!next.includes(`gtm.js?id=${GTM_ID}`)) {
+    next = next.replace(/<head(\s[^>]*)?>/i, (head) => `${head}${GTM_SNIPPET}`);
+  }
   next = deferExternalScripts(next);
   next = enhanceBlogSidebarForm(next);
 
