@@ -18,8 +18,14 @@
  * panoramas too. At 1600 the photos were stretched and looked soft.
  */
 export const MAX_EDGE = 2200;
-const WEBP_QUALITY = 0.88;
-const JPEG_QUALITY = 0.88;
+/**
+ * Tried in order until the photo fits TARGET_BYTES. Nearly all fit at the first;
+ * only very detailed ones (foliage, stonework) step down. The last is kept
+ * whatever it weighs, since the server accepts up to MAX_UPLOAD_BYTES.
+ */
+const QUALITIES = [0.88, 0.82, 0.76, 0.7];
+/** The most a gallery photo should weigh on a page. */
+export const TARGET_BYTES = 950 * 1024;
 
 function toBlob(canvas: HTMLCanvasElement, type: string, quality: number): Promise<Blob | null> {
   return new Promise((resolve) => canvas.toBlob(resolve, type, quality));
@@ -57,12 +63,17 @@ export async function compressImage(file: File): Promise<File> {
   context.drawImage(bitmap, 0, 0, width, height);
   bitmap.close();
 
-  let blob = await toBlob(canvas, "image/webp", WEBP_QUALITY);
-  let extension = "webp";
-  if (!blob || blob.type !== "image/webp") {
-    blob = await toBlob(canvas, "image/jpeg", JPEG_QUALITY);
-    extension = "jpg";
+  let type = "image/webp";
+  let blob: Blob | null = null;
+  for (const quality of QUALITIES) {
+    blob = await toBlob(canvas, type, quality);
+    if (type === "image/webp" && blob?.type !== type) {
+      type = "image/jpeg";
+      blob = await toBlob(canvas, type, quality);
+    }
+    if (blob && blob.size <= TARGET_BYTES) break;
   }
+  const extension = type === "image/webp" ? "webp" : "jpg";
   if (!blob || blob.size >= file.size) return file;
 
   return new File([blob], `${baseName(file.name)}.${extension}`, { type: blob.type });
