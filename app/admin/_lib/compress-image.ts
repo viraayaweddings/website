@@ -12,10 +12,14 @@
  * smaller). The original is kept whenever it is already the smaller file.
  */
 
-/** Longest side, in pixels: full width of the gallery slide on a large screen. */
-export const MAX_EDGE = 1600;
-const WEBP_QUALITY = 0.8;
-const JPEG_QUALITY = 0.82;
+/**
+ * Longest side, in pixels. The gallery slide is about 928x522, so a high-density
+ * (2x) screen draws it from 1856x1044 pixels; 2200 covers that for wide
+ * panoramas too. At 1600 the photos were stretched and looked soft.
+ */
+export const MAX_EDGE = 2200;
+const WEBP_QUALITY = 0.88;
+const JPEG_QUALITY = 0.88;
 
 function toBlob(canvas: HTMLCanvasElement, type: string, quality: number): Promise<Blob | null> {
   return new Promise((resolve) => canvas.toBlob(resolve, type, quality));

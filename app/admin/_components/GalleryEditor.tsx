@@ -186,7 +186,7 @@ export function GalleryEditor({ initial }: { initial: GalleryRowInput[] }) {
         </button>
         <span className="text-xs" style={{ color: "var(--ink-faint)" }}>
           Pick the hotel&apos;s folder: pictures in its &ldquo;Resort View&rdquo;, &ldquo;Room View&rdquo; and
-          &ldquo;Activity View&rdquo; folders go under those tabs. Photos are resized to 1600px and compressed
+          &ldquo;Activity View&rdquo; folders go under those tabs. Photos are resized to 2200px and compressed
           before upload.
         </span>
       </div>
