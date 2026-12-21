@@ -70,7 +70,7 @@ const CARD_NAV: Link[] = [
   { href: "/about-us", label: "About Us" },
   // Unpublished with the rest of the packages links; see EXPLORE above.
   { href: "/real-weddings", label: "Real Weddings" },
-  { href: "/blogs", label: "Blog" },
+  { href: "/blogs", label: "Blogs" },
   { href: "/contact", label: "Contact" },
 ];
 
