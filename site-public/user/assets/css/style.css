@@ -2381,3 +2381,42 @@ body .day-block small {font-size: 14px;}
    phone instead of breaking "Viraaya Weddings" in two. */
 .hero-crumb span {white-space: nowrap;opacity: .8;}
 @media (max-width: 575.98px) {.hero-crumb {flex-wrap: wrap;row-gap: 2px;max-width: 100%;padding: 6px 14px;gap: 6px;border-radius: 18px;font-size: 13px;letter-spacing: .03em;white-space: nowrap;}}
+
+/* A field that holds a value looks chosen, everywhere.
+   The calculators coloured typed and picked values the same taupe as their
+   placeholders, and the page scripts dim a locked date field to half opacity
+   even after it has a date in it, so a filled Budget or Check-Out read as
+   empty. These win over both: the page shells' inline <style> blocks
+   (!important, two classes) and the scripts' inline opacity. Placeholder
+   text, empty selects and empty locked fields keep their muted look.
+   :placeholder-shown means "empty" only for inputs that carry a placeholder,
+   which every calculator input does. */
+html body input.form-control:not(:placeholder-shown),
+html body .form-group input:not([type="checkbox"]):not([type="radio"]):not(:placeholder-shown),
+html body select.form-control:not(:has(option[value=""]:checked)),
+html body select.form-select:not(:has(option[value=""]:checked)),
+html body .form-group select:not(:has(option[value=""]:checked)) {
+  opacity: 1 !important;
+  color: var(--brand-espresso) !important;
+  -webkit-text-fill-color: var(--brand-espresso) !important;
+  font-weight: 500;
+  border-color: rgb(209 170 104 / 70%) !important;
+}
+/* The icon beside a filled field comes back to full strength with it. */
+html body .form-group:has(input:not([type="checkbox"]):not([type="radio"]):not(:placeholder-shown)) > img,
+html body .form-group:has(select option:checked:not([value=""])) > img {opacity: 1 !important;}
+/* (:has() cannot nest, so these test the chosen option directly.) */
+/* Select2 shows its choice in a span; the placeholder keeps its own class. */
+html body .select2-container--default .select2-selection--single .select2-selection__rendered:not(:has(.select2-selection__placeholder)) {
+  color: var(--brand-espresso) !important;
+  font-weight: 500;
+}
+html body .form-group:has(select.select2-hidden-accessible option:checked:not([value=""])) .select2-selection--single {
+  border-color: rgb(209 170 104 / 70%) !important;
+}
+/* Dark-field forms (.fg) keep ivory text; only the dimming is undone. */
+html body .fg input:not(:placeholder-shown),
+html body .fg select:not(:has(option[value=""]:checked)) {
+  color: var(--brand-ivory) !important;
+  -webkit-text-fill-color: var(--brand-ivory) !important;
+}

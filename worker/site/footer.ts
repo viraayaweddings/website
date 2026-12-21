@@ -21,8 +21,8 @@
 import { escapeHtml } from "./escape.ts";
 import type { SiteSettings } from "./settings.ts";
 
-/** The one image in the footer, at the size the old markup rendered it. */
-const LOGO_SRC = "/user/assets/images/viraaya-logo-footer.webp";
+/** The one image in the footer: the same logo the header shows. */
+const LOGO_SRC = "/user/assets/images/viraaya-logo.webp";
 
 interface Link {
   href: string;
