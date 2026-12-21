@@ -351,6 +351,21 @@ export function injectManagedContent(
   // only matches the 54 pages that carry the filter.
   if (input.venueTypes) applyVenueListingHandlers(rewriter, input.venueTypes);
 
+  // The section is called "Blogs". The page shells stored before the rename
+  // still say "Blog" in the breadcrumb and share titles, and the deploy only
+  // inserts missing shells, so the label is corrected here on the way out.
+  rewriter.on('.breadcrumb a[href="/blogs"]', {
+    text(chunk) {
+      if (chunk.text.trim() === "Blog") chunk.replace(chunk.text.replace("Blog", "Blogs"));
+    },
+  });
+  rewriter.on('meta[property="og:title"], meta[name="twitter:title"]', {
+    element(element) {
+      const value = element.getAttribute("content");
+      if (value?.startsWith("Blog – ")) element.setAttribute("content", `Blogs – ${value.slice(7)}`);
+    },
+  });
+
   const siteOrigin = origin || "https://viraayaweddings.com";
   const canonical = publicCanonical(siteOrigin, pathname);
   rewriter.on('link[rel="canonical"]', {
