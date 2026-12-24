@@ -7,6 +7,7 @@ import { filterCityMarkup } from "./city-menu";
 import { restoreHomeNavItem } from "./header-nav";
 import { loadMediaDimensions } from "./image-dimensions";
 import { isHtmlResponse } from "./inject";
+import { hideRealWeddings } from "./real-weddings";
 import { isHeldBack } from "./seo-hold";
 
 const legacyMediaPaths = imageMigrationMap as Record<string, string>;
@@ -347,6 +348,7 @@ function injectEnhancements(html: string, pathname: string): string {
   next = next.replace(GO_TOP_BUTTON, '<button id="goTop" type="button"');
   next = next.replace(LOGO_LINK, '$1$2 aria-label="Viraaya Weddings — home"$3');
   next = restoreHomeNavItem(next, pathname);
+  next = hideRealWeddings(next, pathname);
   next = next.replace(MEGAMENU_HOTELS_LABEL, "<div$1>$2</div>");
   next = next.replace(MEGAMENU_CITY_LABEL, "<div$1>$2</div>");
   next = next.replace(MEGAMENU_PROMO_LABEL, "<span$1>$2</span>");

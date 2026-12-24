@@ -32,7 +32,7 @@ interface Link {
 const EXPLORE: Link[] = [
   { href: "/", label: "Home" },
   { href: "/about-us", label: "About Us" },
-  { href: "/real-weddings", label: "Real Weddings" },
+  // Real Weddings is hidden for now; see real-weddings.ts for bringing it back.
   // Wedding Packages is unpublished: the pages are still live at their URLs,
   // but nothing on the site links to them and they are noindex. Restoring the
   // section is putting this line and its header counterpart back.
@@ -68,8 +68,7 @@ const USEFUL: Link[] = [
 /** The card's own nav, mirroring the reference's second row of links. */
 const CARD_NAV: Link[] = [
   { href: "/about-us", label: "About Us" },
-  // Unpublished with the rest of the packages links; see EXPLORE above.
-  { href: "/real-weddings", label: "Real Weddings" },
+  // Packages and Real Weddings are left out here too; see EXPLORE above.
   { href: "/blogs", label: "Blogs" },
   { href: "/contact", label: "Contact" },
 ];
