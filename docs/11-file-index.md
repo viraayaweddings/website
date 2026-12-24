@@ -164,6 +164,7 @@ Searchable inventory of meaningful project files.
 | `site/calculator-inject.ts` | Patches calculator markup | calculator-store |
 | `site/legacy-calculator-endpoints.ts` | The original Laravel endpoint shapes | calculator-store |
 | `site/city-heading.ts` | Renders a city index heading | labels |
+| `site/venue-shell.ts` | Restores a missing closing tag in stored venue shells as they load | — |
 | `site/content-version.ts` | Cross-instance cache invalidation | schema (`content_version`) |
 | `site/image-dimensions.ts` | Stamps width/height onto `<img>` server-side | schema (`media`) |
 | `site/json-ld.ts` | Structured data for every page type | settings |

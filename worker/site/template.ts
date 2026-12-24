@@ -9,6 +9,7 @@ import { eq } from "drizzle-orm";
 import { getDb, type DatabaseEnv } from "../db/client";
 import { cityPages, pageTemplates, type CityPage } from "../db/schema";
 import { onContentChanged } from "./content-version";
+import { closeVenueMainColumn } from "./venue-shell";
 
 const CACHE_TTL_MS = 300_000;
 
@@ -30,7 +31,7 @@ async function loadAll(env: DatabaseEnv): Promise<Map<string, string>> {
     if (!db) return templateCache?.byKey ?? new Map();
 
     const rows = await db.select({ key: pageTemplates.key, html: pageTemplates.html }).from(pageTemplates);
-    const byKey = new Map(rows.map((row) => [row.key, row.html]));
+    const byKey = new Map(rows.map((row) => [row.key, closeVenueMainColumn(row.html)]));
     templateCache = { at: now, byKey };
     return byKey;
   } catch (error) {

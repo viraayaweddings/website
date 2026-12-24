@@ -1647,7 +1647,7 @@ body .offcanvas.offcanvas-start {width: 100% !important;min-width: auto;border-r
     .main-footer .widget a.btn { width:100%}
     .banner-wrapper__inner .item{background-position: center center !important;}
 }
-@media only screen and (max-width: 992px) {
+@media only screen and (max-width: 991.98px) {
 .js-header nav.navbar {display: flex;flex-wrap: initial;justify-content: space-between;padding: 18px 0px;}
 .js-header .navbar-brand {width: 150px;max-width: 150px;}
 .js-header .navbar .main-menu {max-width: 100%;width: 100%;position: fixed;background-color: var(--brand-ivory);border-top: solid 1px var(--brand-sand);right: 0;transform: translateY(-100%);transition: all 0.5s ease;z-index: -1;top: 0px;padding-top: 10px;}
@@ -2339,7 +2339,7 @@ body .offcanvas.offcanvas-start.CostSummary.vw-budget-results {width: min(920px,
 .tablink-wrapper::-webkit-scrollbar, .megamenulink-wrapper .megamenu-links::-webkit-scrollbar {width: 6px;}
 .tablink-wrapper::-webkit-scrollbar-track, .megamenulink-wrapper .megamenu-links::-webkit-scrollbar-track {background: transparent;}
 .tablink-wrapper::-webkit-scrollbar-thumb, .megamenulink-wrapper .megamenu-links::-webkit-scrollbar-thumb {background-color: var(--brand-champagne);border-radius: 6px;}
-@media (min-width: 993px) {
+@media (min-width: 992px) {
     .nav-item.dropdown.position-static .dropdown-menu.megamenu {border: 1px solid rgb(209 170 104 / 24%);box-shadow: 0 28px 48px -28px rgb(75 61 52 / 40%);}
     .tablink-wrapper {-webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 36px), transparent);mask-image: linear-gradient(to bottom, #000 calc(100% - 36px), transparent);padding-bottom: 36px;}
     .tablink-wrapper > .text-prime-dark, .tablink-wrapper > .text-prime-dark small {font-size: 14px;font-weight: 700;letter-spacing: .08em;text-transform: uppercase;color: var(--brand-taupe) !important;}
@@ -2458,4 +2458,54 @@ html body .consultation-wrapper .booking-layout .dayContainer {min-width: 0 !imp
 /* On the narrowest phones the month-to-year gap squeezed "2026" to "202". */
 @media (max-width: 379.98px) {
   html body .consultation-wrapper .booking-layout .booking-left .flatpickr-months .flatpickr-current-month {gap: 16px;}
+}
+
+/* Cost Summary on phones: two items a row, each price whole. Four across left
+   a price about 55px, and the panel's break-anywhere split it mid-number. */
+@media (max-width: 767.98px) {
+  html body .CostSummary .days-box .room-card-details ul {display: grid;grid-template-columns: repeat(2, minmax(0, 1fr));gap: 12px 16px;margin-bottom: 0;}
+  html body .CostSummary .days-box .room-card-details li {margin: 0;}
+  html body .CostSummary .days-box .prices {white-space: nowrap;overflow-wrap: normal;}
+  html body .CostSummary .cost-row > span:last-child {flex: 0 0 auto;white-space: nowrap;overflow-wrap: normal;}
+}
+
+/* Venue sidebar dates: too narrow side by side on small screens for "Select
+   date" and its arrow, so they stack until there is room for both. */
+html body .listing-details-calculator .cost-calculator-widget .form-group.dropdown-icon:after {right: 12px;}
+@media (min-width: 992px) and (max-width: 1279.98px) {
+  html body .listing-details-calculator .cost-calculator-widget .row > .col-md-6 {flex: 0 0 auto;width: 100%;}
+}
+
+/* Venue cards beside the narrow sidebar: the second button ran past the card. */
+html body .venue-card .gap-2-custom {flex-wrap: wrap;}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  /* Availability form: a date and its icon need more than half the card. */
+  html body .row > .col-md-6:has(> .form-group > [id$="_checkin"], > .form-group > [id$="_checkout"]) {flex: 0 0 auto;width: 100%;}
+  /* Compare page: five hotels across left room for "Sea..."; three fit. */
+  html body .cho-hoteL .row-cols-lg-5 > [class*="col"] {flex: 0 0 auto;width: 33.3333%;}
+}
+/* City pages on small phones: the hotel search gets a line of its own. */
+@media (max-width: 479.98px) {
+  html body .listing-wrapper .search-box:has(#hotelSearch) {flex-wrap: wrap;height: auto;border-radius: 20px;padding: 6px 12px;}
+  html body .listing-wrapper .search-box:has(#hotelSearch) > .border-start {display: none;}
+  html body .listing-wrapper .search-box:has(#hotelSearch) > .city-select-wrapper {flex: 1 1 calc(100% - 48px);width: auto;}
+  html body .listing-wrapper .search-box #hotelSearch {flex: 1 1 100%;border-top: 1px solid var(--brand-sand) !important;border-radius: 0;}
+}
+
+/* Availability form: beside the intro text its card is too narrow for city and
+   hotel side by side ("U...", "R..."), so each pair stacks, as on phones. */
+html body #hotel-container {container-type: inline-size;}
+@media (min-width: 768px) {
+  @container (max-width: 519.98px) {
+    html body #hotel-container .row > [class*="col-md-"] {flex: 0 0 auto;width: 100%;}
+  }
+}
+
+/* Package cards: the header shrank to its minimum height when the text above ran
+   long, sliding the price under the Explore button. */
+html body .packages-wrapper .elite-card .elite-top {flex: 0 0 auto;}
+
+/* Smallest phones: "Select a Budget" was a few pixels too long for its box. */
+@media (max-width: 379.98px) {
+  html body .cost-calculator-widget .form-group #budgetSelect {padding-left: 38px;font-size: 13px !important;}
 }
