@@ -2509,3 +2509,8 @@ html body .packages-wrapper .elite-card .elite-top {flex: 0 0 auto;}
 @media (max-width: 379.98px) {
   html body .cost-calculator-widget .form-group #budgetSelect {padding-left: 38px;font-size: 13px !important;}
 }
+
+/* Consultation slots: hovering looked exactly like choosing, so two times could
+   seem selected. Only the chosen one is dark; one that has passed is faint. */
+html body .consultation-wrapper .booking-right #time-slots .time-slot:hover:not(.active) {background: rgb(255 249 242 / 65%);color: var(--brand-espresso);}
+html body .consultation-wrapper .booking-right #time-slots .time-slot:disabled {background: transparent;color: var(--brand-taupe);opacity: .5;text-decoration: line-through;cursor: not-allowed;}

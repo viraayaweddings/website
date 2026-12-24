@@ -16,6 +16,7 @@ Client-side behavior on the public site.
 | `currency-switcher.js` | INR display; intercepts calculator API calls to static JSON | Calculator, compare, venue pages |
 | `mutation-observer-guard.js` | Popper stub + safe MutationObserver | Global (prevents clone JS errors) |
 | `city-filter-mobile.js` | Opens the city filter sidebar as a sheet on narrow screens | Injected into city and venue pages |
+| `consultation-slots.js` | Keeps the chosen time when the date changes; blocks past dates and times (India clock) | Injected where the consultation slots are |
 
 ---
 

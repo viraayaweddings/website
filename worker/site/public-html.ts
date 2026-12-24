@@ -56,6 +56,9 @@ const SKIP_LINK =
 
 const CITY_FILTER_SCRIPT = '<script src="/js/city-filter-mobile.js" defer></script>';
 
+/** Keeps the chosen time and blocks the past on the consultation calendar. */
+const CONSULTATION_SLOTS_SCRIPT = '<script src="/js/consultation-slots.js" defer></script>';
+
 /**
  * The two fonts every page needs before first paint: Lato 400 is the `body`
  * default, Cormorant Garamond 600 is what every `<h1>` renders in. Preloading
@@ -339,6 +342,10 @@ function injectEnhancements(html: string, pathname: string): string {
     (pathname.startsWith("/destination-wedding/") || pathname === "/hotel-listing")
   ) {
     next = next.replace("</body>", `${CITY_FILTER_SCRIPT}</body>`);
+  }
+
+  if (next.includes('id="time-slots"') && !next.includes("consultation-slots.js")) {
+    next = next.replace("</body>", `${CONSULTATION_SLOTS_SCRIPT}</body>`);
   }
 
   if (!next.includes('id="main-content"') && next.includes('id="main"')) {
