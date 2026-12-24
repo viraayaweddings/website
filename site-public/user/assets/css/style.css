@@ -2420,3 +2420,42 @@ html body .fg select:not(:has(option[value=""]:checked)) {
   color: var(--brand-ivory) !important;
   -webkit-text-fill-color: var(--brand-ivory) !important;
 }
+
+/* Page shells stored in the database keep <style> blocks of their own that a
+   deploy never rewrites, so the rules below are specific enough to beat them. */
+
+/* Cost Summary: the whole panel scrolls, under its sticky header. The
+   disclaimer sits beside the body on venue pages; with only the body
+   scrolling, it took a laptop's full height and left the costs a sliver. */
+html body .offcanvas.offcanvas-start.CostSummary {overflow-x: hidden !important;overflow-y: auto !important;}
+html body .CostSummary > .offcanvas-header {flex: 0 0 auto;}
+html body .CostSummary > .offcanvas-body {flex: 0 0 auto;overflow: visible !important;}
+html body .CostSummary > .disclaimer {flex: 0 0 auto;padding-bottom: 20px;}
+
+/* Rooms and meals: four across needs about 470px before "No. of Rooms" fits
+   its box. The venue sidebar is narrower than that, so there they pair up. */
+html body .day-section {container-type: inline-size;}
+html body .day-section .form-group .form-control {padding-right: 4px !important;}
+@media (min-width: 768px) {
+  @container (max-width: 469.98px) {
+    html body .day-section .row > [class*="col-md-3"] {flex: 0 0 auto;width: 50%;}
+    html body .day-section .form-group .form-control {padding-left: 15px !important;}
+  }
+}
+
+/* Consultation time slots: sized to the list. Centred in a fixed 340px box,
+   the overflow went off the top, where no scrolling could reach the heading. */
+html body .consultation-wrapper .booking-right #time-slots.time-slot-list {
+  justify-content: flex-start !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+  padding: 16px 0 !important;
+}
+/* flatpickr gives the day grid a 308px floor, which cut off Saturday on phones. */
+html body .consultation-wrapper .booking-layout .dayContainer {min-width: 0 !important;}
+/* On the narrowest phones the month-to-year gap squeezed "2026" to "202". */
+@media (max-width: 379.98px) {
+  html body .consultation-wrapper .booking-layout .booking-left .flatpickr-months .flatpickr-current-month {gap: 16px;}
+}
